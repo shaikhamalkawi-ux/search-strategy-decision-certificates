@@ -48,3 +48,7 @@ The compact workflow covers the primary SYNERGY-family comparison, not every sec
 ## License and citation
 
 The repository contents are publicly readable. An OSI-approved code licence (MIT proposed) remains subject to explicit rights-holder approval; no licence grant is implied by public access. A version-specific archival DOI and the final citation are pending. Respect the upstream data terms and obtain original source files from the recorded providers.
+
+### Presentation verification
+
+A private archive-to-presentation replay verified all 21 tables and 3 figures in R32-EP4, including 23/23 external files and all 92 inline table body cells. See the [receipt](tests/presentation_asset_QA.json) and [coverage map](docs/MANUSCRIPT_COVERAGE.md). This verifies the frozen results-to-display layer; the private manuscript and original result archives are not released here. It does not claim a public raw-source-to-PDF build.

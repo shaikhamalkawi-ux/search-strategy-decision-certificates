@@ -1,25 +1,25 @@
-document,display,anchor,asset,source_stage,workflow,verification_run,coverage,description
-Main,Table 1,tab:ranking,ranking.tex,R14,ranking_alias,47686569128,PASS computation; presentation asset rebuild not claimed,Six-order archive-specific ranking comparison
-Main,Table 2,tab:primary,primary.tex,R18/R19/R30,portfolio_full; conformance,47684911526; PENDING,"PASS primary computation via full replay; direct primary-case checker local PASS, online gate pending",Matched primary count comparison
-Main,Figure 1,fig:cost,costs.pdf,R17/R18/R19,portfolio_full,47684911526,PASS computation; presentation asset rebuild not claimed,Additional count costs and hindsight minimum
-Main,Figure 2,fig:review,external_review_savings.pdf,R19/R24,cost_dependence,47682273737,PASS computation; presentation asset rebuild not claimed,External review-level paired differences
-Main,Table 3,tab:domainrobust,domain_robustness.tex,R24,cost_dependence,47682273737,PASS computation; presentation asset rebuild not claimed,Domain-stratified cost sensitivity
-Main,Table 4,tab:clef,clef_tolerances.tex,R31,clef,47661300122,PASS computation; presentation asset rebuild not claimed,CLEF count comparison across tolerances
-Main,Table 5,tab:tolerance,count_tolerances.tex,R17/R18/R19,portfolio_full,47684911526,PASS computation; presentation asset rebuild not claimed,Count tolerance and hindsight costs
-Main,Figure 3,fig:half,half_cap.pdf,R17/R18/R19,portfolio_full,47684911526,PASS computation; presentation asset rebuild not claimed,Half-workload certification
-Main,Table 6,tab:category,inline,R22,boolean,47680793158,PASS computation; presentation asset rebuild not claimed,Boolean contract outcome counts
-Supplement,Table S1,tab:admission,admission.tex,R19/R24,cost_dependence,47682273737,PASS computation; presentation asset rebuild not claimed,Frozen external admission fields
-Supplement,Table S2,tab:dev,dev_all.tex,R17/R18,portfolio_full,47684911526,PASS computation; presentation asset rebuild not claimed,Development matched comparisons
-Supplement,Table S3,tab:external,external_all.tex,R19,portfolio_full,47684911526,PASS computation; presentation asset rebuild not claimed,External matched comparisons
-Supplement,Table S4,tab:reviewcost,external_reviews.tex,R19/R24,cost_dependence,47682273737,PASS computation; presentation asset rebuild not claimed,Review-level primary costs
-Supplement,Table S5,tab:qa,inline,R17/R18/R19/R20,portfolio_full; ranking_alias,47684911526; 47686569128,PASS computation; presentation asset rebuild not claimed,Computational verification counts
-Supplement,Table S6,(inline/caption),boolean_contracts.tex,R22,boolean,47680793158,PASS computation; presentation asset rebuild not claimed,Boolean contract costs
-Supplement,Table S7,(inline/caption),label_error.tex,R22,boolean,47680793158,PASS computation; presentation asset rebuild not claimed,Label-error sensitivity
-Supplement,Table S8,(inline/caption),cost_robustness.tex,R23,cost_dependence,47682273737,PASS computation; presentation asset rebuild not claimed,Hypothetical weighted costs
-Supplement,Table S9,(inline/caption),subgroup_robustness.tex,R24,cost_dependence,47682273737,PASS computation; presentation asset rebuild not claimed,Subgroup sensitivity
-Supplement,Table S10,(inline/caption),deletion_robustness.tex,R24,cost_dependence,47682273737,PASS computation; presentation asset rebuild not claimed,Review-deletion sensitivity
-Supplement,Table S11,(inline/caption),inline,R25,conformance,PENDING,PASS local conformance; fresh source-only gate pending,Packet conformance
-Supplement,Table S12,tab:sessionQA,inline,R26,conformance,PENDING,PASS local conformance; fresh source-only gate pending,Resumable session conformance
-Supplement,Table S13,tab:clefstrata,clef_strata.tex,R31,clef,47661300122,PASS computation; presentation asset rebuild not claimed,CLEF cap/type strata
-Supplement,Table S14,tab:clefdep,clef_dependence.tex,R31,clef,47661300122,PASS computation; presentation asset rebuild not claimed,CLEF overlap components
-Supplement,Table S15,tab:cleftopics,clef_topics.tex,R31,clef,47661300122,PASS computation; presentation asset rebuild not claimed,All CLEF topics
+document,display,anchor,asset,source_stage,workflow,verification_run,coverage,description,presentation_verification
+Main,Table 1,tab:ranking,ranking.tex,R14,ranking_alias,47686569128,PASS computation,Six-order archive-specific ranking comparison,PASS private archive replay: byte-identical
+Main,Table 2,tab:primary,primary.tex,R18/R19/R30,portfolio_full; conformance,47684911526; PENDING,"PASS primary computation via full replay; direct primary-case checker local PASS, online gate pending",Matched primary count comparison,PASS private archive replay: byte-identical
+Main,Figure 1,fig:cost,costs.pdf,R17/R18/R19,portfolio_full,47684911526,PASS computation,Additional count costs and hindsight minimum,PASS private archive replay: byte-identical
+Main,Figure 2,fig:review,external_review_savings.pdf,R19/R24,cost_dependence,47682273737,PASS computation,External review-level paired differences,PASS private archive replay: byte-identical
+Main,Table 3,tab:domainrobust,domain_robustness.tex,R24,cost_dependence,47682273737,PASS computation,Domain-stratified cost sensitivity,PASS private archive replay: byte-identical
+Main,Table 4,tab:clef,clef_tolerances.tex,R31,clef,47661300122,PASS computation,CLEF count comparison across tolerances,PASS private archive replay: byte-identical
+Main,Table 5,tab:tolerance,count_tolerances.tex,R17/R18/R19,portfolio_full,47684911526,PASS computation,Count tolerance and hindsight costs,PASS private archive replay: byte-identical
+Main,Figure 3,fig:half,half_cap.pdf,R17/R18/R19,portfolio_full,47684911526,PASS computation,Half-workload certification,PASS private archive replay: byte-identical
+Main,Table 6,tab:category,inline,R22,boolean,47680793158,PASS computation,Boolean contract outcome counts,PASS private archive replay: inline body cells
+Supplement,Table S1,tab:admission,admission.tex,R19/R24,cost_dependence,47682273737,PASS computation,Frozen external admission fields,PASS private archive replay: byte-identical
+Supplement,Table S2,tab:dev,dev_all.tex,R17/R18,portfolio_full,47684911526,PASS computation,Development matched comparisons,PASS private archive replay: byte-identical
+Supplement,Table S3,tab:external,external_all.tex,R19,portfolio_full,47684911526,PASS computation,External matched comparisons,PASS private archive replay: byte-identical
+Supplement,Table S4,tab:reviewcost,external_reviews.tex,R19/R24,cost_dependence,47682273737,PASS computation,Review-level primary costs,PASS private archive replay: byte-identical
+Supplement,Table S5,tab:qa,inline,R17/R18/R19/R20,portfolio_full; ranking_alias,47684911526; 47686569128,PASS computation,Computational verification counts,PASS private archive replay: inline body cells
+Supplement,Table S6,(inline/caption),boolean_contracts.tex,R22,boolean,47680793158,PASS computation,Boolean contract costs,PASS private archive replay: byte-identical
+Supplement,Table S7,(inline/caption),label_error.tex,R22,boolean,47680793158,PASS computation,Label-error sensitivity,PASS private archive replay: byte-identical
+Supplement,Table S8,(inline/caption),cost_robustness.tex,R23,cost_dependence,47682273737,PASS computation,Hypothetical weighted costs,PASS private archive replay: byte-identical
+Supplement,Table S9,(inline/caption),subgroup_robustness.tex,R24,cost_dependence,47682273737,PASS computation,Subgroup sensitivity,PASS private archive replay: byte-identical
+Supplement,Table S10,(inline/caption),deletion_robustness.tex,R24,cost_dependence,47682273737,PASS computation,Review-deletion sensitivity,PASS private archive replay: byte-identical
+Supplement,Table S11,(inline/caption),inline,R25,conformance,PENDING,PASS local conformance; fresh source-only gate pending,Packet conformance,PASS private archive replay: inline body cells
+Supplement,Table S12,tab:sessionQA,inline,R26,conformance,PENDING,PASS local conformance; fresh source-only gate pending,Resumable session conformance,PASS private archive replay: inline body cells
+Supplement,Table S13,tab:clefstrata,clef_strata.tex,R31,clef,47661300122,PASS computation,CLEF cap/type strata,PASS private archive replay: byte-identical
+Supplement,Table S14,tab:clefdep,clef_dependence.tex,R31,clef,47661300122,PASS computation,CLEF overlap components,PASS private archive replay: byte-identical
+Supplement,Table S15,tab:cleftopics,clef_topics.tex,R31,clef,47661300122,PASS computation,All CLEF topics,PASS private archive replay: byte-identical

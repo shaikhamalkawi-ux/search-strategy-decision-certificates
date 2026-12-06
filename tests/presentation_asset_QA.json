@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "scope": "Historical archive-to-presentation regeneration, not fresh acquisition or complete manuscript prose/theorem audit. Exact figures depend on the tested plotting environment. All printed inline cells checked from frozen result objects.",
+  "baseline": "R32-EP4",
+  "display_assets_verified": 24,
+  "used_external_tables": 17,
+  "figures": 3,
+  "inline_table_cells": {
+    "Main Table 6": 32,
+    "Supplement Table S5": 24,
+    "Supplement Table S11": 18,
+    "Supplement Table S12": 18
+  },
+  "external_assets_sha256": {
+    "figures/costs.pdf": "8c56d610d8e2458cc4068c8ba31f1c3056a5e7c1b722f08e5d8e51c726a3f3a5",
+    "figures/external_review_savings.pdf": "fa0799366a11ecd20860f07648a98f96f576b15eac485963da158c8fb3e2aae2",
+    "figures/half_cap.pdf": "7e9565eb3fc7379ed732c1452b0c16578f3fa379a60959410652c0c7b262844e",
+    "tables/admission.tex": "2faae990e6fd0d9dba58a321afa0d8430137b9279edbddcb10f2566ed414738b",
+    "tables/boolean_contracts.tex": "9f61a115f224fabf555a957b855c4fc0507b9e8210e0691cc0ab16cbe9899f8b",
+    "tables/clef_dependence.tex": "86fd11c9ec9d34951790ecc30f4cbdba11c516b826842752c0644332b271dd3e",
+    "tables/clef_strata.tex": "cb120d373378384af1659eed305ef91510da4c42d02aef8e18fa20b69ecf61ff",
+    "tables/clef_tolerances.tex": "54febae228b90cda4af880951222086865823f21e35c1ef8272e707c86626051",
+    "tables/clef_topics.tex": "e558f9523a7a3e38c4dc1c878d1f3f34d100e93e518cf5b0d6f94d1a1870ee31",
+    "tables/cost_robustness.tex": "0b89d2893ef6ecbe89c1aa46cccbfce3c01bb78250d8a64da1bae9ba76a6b22e",
+    "tables/count_tolerances.tex": "2fa27ac4d26303515a835d324b94fd3a27623eb5dc9aeb43ace09c2e42b6f394",
+    "tables/deletion_robustness.tex": "f8e272f5c2b954e9690daf14bf2ff1dff2979b426eba52230a83d510affb191d",
+    "tables/dev_all.tex": "9f1bc796028d630002018542b34ce4ccc0a49da4557c1aaaec819f90c8664686",
+    "tables/domain_robustness.tex": "0c5a7e27b723eb9b6d020c00c44bbb77befc9f4eeda8c665f3c14ac7ff175009",
+    "tables/external_all.tex": "17fdcb933f86e714450b1d31b5fa21e7f276b41395048da8436990fba75ae0d3",
+    "tables/external_reviews.tex": "1fcd1b167c6a6a32f6961828a50571c2f6d473a59c6b9e2c54a8c80273f84ab6",
+    "tables/identity_tolerances.tex": "1deabf966e9b8be665d5c6301946796d0c0bd8805ef730f6e1745a202ba68686",
+    "tables/label_error.tex": "ddf3909b5350decd3a98015266e13fdc758474e29c396b4cf8eb640df1c4ed05",
+    "tables/lineage_verification.json": "d067527f1e9575184e478dd29c207d87920599ff436578fe87766395de6dd986",
+    "tables/numeric_anchors.json": "04b51079001118a06728a65379a95ec1d764aab1e51744210cbbd113fd381312",
+    "tables/primary.tex": "5f84813ed8be3661cd643e18c6fccd781c45fbe47e5f57beeb8c60816e501cff",
+    "tables/ranking.tex": "9e7b9b292a66a23d7ec2ab91ce681e7c9d46209e6b976e995205ba8ec4ebea1b",
+    "tables/subgroup_robustness.tex": "a319c8611632a3e9617cdaa788798abf31817fa97f98cb72452792579a529bcf"
+  },
+  "unused_extra_table": "identity_tolerances.tex",
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "scientific_changes": false,
+  "private_presentation_replay": true,
+  "public_presentation_replay": false
+}
