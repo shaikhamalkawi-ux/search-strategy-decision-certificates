@@ -1,0 +1,67 @@
+{
+  "budgets": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "development_reviews": [
+    "Appenzeller-Herzog_2019",
+    "Bos_2018",
+    "Brouwer_2019",
+    "Chou_2003",
+    "Chou_2004",
+    "Donners_2021",
+    "Hall_2012",
+    "Jeyaraman_2020",
+    "Leenaars_2019",
+    "Leenaars_2020",
+    "Meijboom_2021",
+    "Menon_2022",
+    "Moran_2021",
+    "Muthu_2021",
+    "Nelson_2002",
+    "Oud_2018",
+    "Radjenovic_2013",
+    "Sep_2021",
+    "Smid_2020",
+    "Walker_2018",
+    "Wassenaar_2017",
+    "Wolters_2018",
+    "van_Dis_2020",
+    "van_de_Schoot_2018",
+    "van_der_Valk_2021",
+    "van_der_Waal_2022"
+  ],
+  "development_source_label_ids": 166085,
+  "external_reviews": [
+    "Ali_2024",
+    "Aouad_2024",
+    "Boersma-van_Dam_2024",
+    "Brons_2024",
+    "Cozim-Melges_2024",
+    "Harms_2024",
+    "Maciel_2024",
+    "Mejean_2024",
+    "Monschau_2025",
+    "Moseng_2024",
+    "Sanchez-Gomez_2024",
+    "Taschner_2024",
+    "Wijnen_2024",
+    "van_Ballegooijen_2024",
+    "van_de_Schoot_2025"
+  ],
+  "methods": [
+    "BM25_TITLE",
+    "BM25_EXPANSION",
+    "ROCCHIO",
+    "TFIDF_TITLE_SHARED_PREFIX"
+  ],
+  "objective": "count",
+  "old_id_list_sha256": "c8a40295da1e18f5c81c781dcedb97682ed36114de83b8dc0b97793f15058bc1",
+  "policies": [
+    "greedy_safe_regret",
+    "estimated_winner"
+  ],
+  "primary_tolerance": 3,
+  "reference_scope": "frozen admitted cohort only; does not redo the prior review-identity/DOI/PMID sensitivity gates"
+}

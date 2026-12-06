@@ -1,0 +1,17 @@
+plan,rank,id
+original,1,A
+original,2,B
+original,3,C
+original,4,D
+expanded,1,A
+expanded,2,E
+expanded,3,F
+expanded,4,D
+rocchio,1,C
+rocchio,2,E
+rocchio,3,G
+rocchio,4,B
+alternate,1,A
+alternate,2,B
+alternate,3,F
+alternate,4,G

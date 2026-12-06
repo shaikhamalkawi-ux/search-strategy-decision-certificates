@@ -1,0 +1,13 @@
+# Browser application deployment
+
+Repository: https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates
+
+`index.html` is the primary user interface. HTML/CSS/JavaScript run entirely in the browser; Python is reserved for scientific reproduction and independent certificate verification. No Python web server, authentication or backend service is necessary on GitHub Pages.
+
+To deploy: Settings > Pages > Deploy from a branch > main > /(root) > Save. Expected address: https://shaikhamalkawi-ux.github.io/search-strategy-decision-certificates/ . This address must be confirmed by a successful unauthenticated HTTPS request and guided-example/packet-export test before it is described as operational in the paper.
+
+The synthetic walkthrough is: Load and start example; use synthetic judgment twice (E=1, F=1); the expanded list is certified with regret zero and one remaining unknown record. Export the decision packet and verify it using `python reproduction/primary/decision_tool/tool/verify_packet.py <packet.json>`. The digest checks consistency, not truth of judgments. This demonstrates the conditional mathematical guarantee, not actual search recall or prospective human-time savings.
+
+Official Pages instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+After verification, update the README and the manuscript with the actual repository and application URLs. Keep all private data and uncleared projections out of the repository. A permanent DOI and licence remain pending.

@@ -1,0 +1,43 @@
+{
+  "schema": "search-revision-audit/v1",
+  "context": "synthetic demo | frozen snapshot | fixed eligibility",
+  "mode": "pair",
+  "plans": [
+    {
+      "name": "original",
+      "ids": [
+        "record-01",
+        "record-02"
+      ]
+    },
+    {
+      "name": "revision",
+      "ids": [
+        "record-01",
+        "record-03"
+      ]
+    }
+  ],
+  "known": [
+    {
+      "id": "record-01",
+      "label": 1,
+      "categories": [
+        "rare"
+      ]
+    },
+    {
+      "id": "record-02",
+      "label": 0,
+      "categories": []
+    }
+  ],
+  "settings": {
+    "contract": "CA",
+    "categories": [
+      "rare"
+    ],
+    "target": null,
+    "error_budget": 0
+  }
+}

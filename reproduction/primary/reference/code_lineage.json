@@ -1,0 +1,64 @@
+[
+  {
+    "curated_sha256": "67faf4018716f6e4bfe6f735eab40ef1e944047ecca543094db56af336b32437",
+    "function_ast_parity": true,
+    "function_names": [
+      "audit",
+      "cert",
+      "change",
+      "delta",
+      "sha"
+    ],
+    "module": "frozen_case_loader.py",
+    "omitted": "legacy entry points, unrelated functions, imports and historical archive dependencies",
+    "original_sha256": "27654c2ae117ec78e1fc963de70b27992b1af2d5a917c6888ef5594967333b9e"
+  },
+  {
+    "curated_sha256": "5e36fd67168bed85ee3c3a566af6a3f26f5e9f1af5b5521e8b09ef42cfa14112",
+    "function_ast_parity": true,
+    "function_names": [
+      "abstract_text",
+      "first_three",
+      "frozen_four",
+      "iter_works",
+      "norm_id",
+      "parse_work_objects",
+      "rank",
+      "tokens"
+    ],
+    "module": "frozen_four.py",
+    "omitted": "legacy entry points, unrelated functions, imports and historical archive dependencies",
+    "original_sha256": "e02aa6b650a08cf7e1b97f6874dd04b65f8d9e7dc4c945ca5aa75964b80b4af8"
+  },
+  {
+    "curated_sha256": "8ba7c9a34ce40c132ba154390beb8350034a1e3ab248a742491b52e3eab76e71",
+    "function_ast_parity": true,
+    "function_names": [
+      "audit",
+      "quartile"
+    ],
+    "module": "run_r18.py",
+    "omitted": "legacy entry points, unrelated functions, imports and historical archive dependencies",
+    "original_sha256": "157afe14ad8d77dde023bf461a31423578e108cd6fedb25bb824a00204cde956"
+  },
+  {
+    "curated_sha256": "915aebc14225943ff610299d380590f6436c1de959aa58eb48e0afa0162aea9a",
+    "function_ast_parity": true,
+    "function_names": [
+      "direct"
+    ],
+    "module": "verify_r18.py",
+    "omitted": "legacy entry points, unrelated functions, imports and historical archive dependencies",
+    "original_sha256": "4c38e63312d6288d3e5b5d5ca5e3b5db67dcae8c051e79588a3a8cdd15b7ed0e"
+  },
+  {
+    "curated_sha256": "7e385f59a4ca698c1d8cec800d0e616fd6c62a4fff11c6215fb40c3a1259c0da",
+    "function_ast_parity": true,
+    "function_names": [
+      "parse_review"
+    ],
+    "module": "run_external.py",
+    "omitted": "legacy entry points, unrelated functions, imports and historical archive dependencies",
+    "original_sha256": "929591156c37ffecc3769b9383b5e89b1718f8c301dbc880aee921010fb8fb9f"
+  }
+]

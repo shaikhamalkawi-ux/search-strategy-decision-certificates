@@ -1,0 +1,202 @@
+{
+  "schema": "search-revision-session/v1",
+  "initial": {
+    "schema": "search-revision-audit/v1",
+    "context": "Synthetic portfolio; fixed eligibility and snapshot",
+    "mode": "portfolio",
+    "plans": [
+      {
+        "name": "original",
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "expanded",
+        "ids": [
+          "A",
+          "E",
+          "F",
+          "D"
+        ]
+      },
+      {
+        "name": "rocchio",
+        "ids": [
+          "C",
+          "E",
+          "G",
+          "B"
+        ]
+      },
+      {
+        "name": "alternate",
+        "ids": [
+          "A",
+          "B",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "known": [
+      {
+        "id": "A",
+        "label": 1,
+        "categories": []
+      },
+      {
+        "id": "B",
+        "label": 0,
+        "categories": []
+      },
+      {
+        "id": "C",
+        "label": 1,
+        "categories": []
+      },
+      {
+        "id": "D",
+        "label": 0,
+        "categories": []
+      }
+    ],
+    "settings": {
+      "tolerance": 0,
+      "identity": false
+    }
+  },
+  "policy": "estimated_winner",
+  "genesis_sha256": "463ed5c40833a438c5f78d06854bfc2fa1d8cd6a2e3d9d102e376575aa9f5265",
+  "events": [],
+  "head_sha256": "463ed5c40833a438c5f78d06854bfc2fa1d8cd6a2e3d9d102e376575aa9f5265",
+  "packet": {
+    "input": {
+      "schema": "search-revision-audit/v1",
+      "context": "Synthetic portfolio; fixed eligibility and snapshot",
+      "mode": "portfolio",
+      "plans": [
+        {
+          "name": "original",
+          "ids": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "name": "expanded",
+          "ids": [
+            "A",
+            "E",
+            "F",
+            "D"
+          ]
+        },
+        {
+          "name": "rocchio",
+          "ids": [
+            "C",
+            "E",
+            "G",
+            "B"
+          ]
+        },
+        {
+          "name": "alternate",
+          "ids": [
+            "A",
+            "B",
+            "F",
+            "G"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "id": "A",
+          "label": 1,
+          "categories": []
+        },
+        {
+          "id": "B",
+          "label": 0,
+          "categories": []
+        },
+        {
+          "id": "C",
+          "label": 1,
+          "categories": []
+        },
+        {
+          "id": "D",
+          "label": 0,
+          "categories": []
+        }
+      ],
+      "settings": {
+        "tolerance": 0,
+        "identity": false
+      }
+    },
+    "input_sha256": "f3909581788a9441384c7d9baf906839ff6db0c873db3dc5400d0bd534092f27",
+    "decision": {
+      "eligible": [
+        "original",
+        "expanded",
+        "rocchio",
+        "alternate"
+      ],
+      "incumbent_screened": 4,
+      "additional_screened": 0,
+      "remaining_eligible": 3,
+      "retained_observed_positives": [
+        "A",
+        "C"
+      ],
+      "status": "HOLD",
+      "selected": "original",
+      "certified_regret": 1,
+      "incumbent_upper_loss": 0,
+      "upper_difference": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "known_count": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "safe": [
+        "original"
+      ]
+    }
+  }
+}

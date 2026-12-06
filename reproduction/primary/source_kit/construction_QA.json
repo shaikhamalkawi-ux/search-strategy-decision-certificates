@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "wrapper_count": 18,
+  "stored_members": 177,
+  "workbooks": 5,
+  "optional_sr4cs": 3,
+  "member_payload_bytes": 649301964,
+  "structural_bytes": 30628,
+  "source_release_checks": 177,
+  "source_metadata_versions": [
+    "1.0",
+    "3.0"
+  ],
+  "source_data_in_recipes": false,
+  "raw_source_redistributed": false,
+  "remote_reacquisition_tested": false
+}

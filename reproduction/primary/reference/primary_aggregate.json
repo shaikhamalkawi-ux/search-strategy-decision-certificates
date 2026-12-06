@@ -1,0 +1,22 @@
+{
+  "development": {
+    "baseline_added": 16189,
+    "cases": 78,
+    "incumbent_screening": 27120,
+    "losses": 0,
+    "reviews": 26,
+    "target_added": 9835,
+    "ties": 4,
+    "wins": 22
+  },
+  "external": {
+    "baseline_added": 4029,
+    "cases": 45,
+    "incumbent_screening": 8268,
+    "losses": 1,
+    "reviews": 15,
+    "target_added": 2620,
+    "ties": 1,
+    "wins": 13
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "README.md": "7fab3eb69ea07a1cf56e88aa043c1cd9a1efd5af1489604c3f9424c35efc6eaf",
+  "SOURCE_RIGHTS.md": "47331e10498eeff817e4358a8267fcd244969df1f075dfdc87a8a9a64322a5dd",
+  "archive_recipes.json": "3ea4f8c689cfd58dc13bfdc6f622cf446f97d0ed1be65cfe638d680b8aa91f90",
+  "construction_QA.json": "fda09b9bd09b372494d721ac5311b8e91bf949eb421d5216c839a47205e7e4a6",
+  "reconstruction_QA.json": "8c981c123e445de10b945da271c796f760273f524640d577b00ef10eb11da571",
+  "restore_sources.py": "d93c1aa2a7a4cb47c6209d1cfbd86fb082215e0d41397e3b4ff0f291772b18e9",
+  "source_registry.json": "a4087b7fb5d0c1e156eb947f2db4a53b3f637220bcb510a595a9adbf47091b9c",
+  "test_restore.py": "d8be1f2c4ec6b82079a9f53e49cbfe1105f8a87c672e283318ffaffccf1209d4",
+  "verify_release.py": "7f80a82914c1402dba17792873d93c3fe8fb14c3555d136f76b95afbaa085386"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "synthetic_paths": 602,
+  "matched_decisions": 765,
+  "matched_recommendations_or_terminal_states": 765,
+  "exhaustive_binary_completions_checked": 3854,
+  "verified_python_packets": 765,
+  "inline_core_identical": true,
+  "scope": "Synthetic implementation checks only; no empirical result, live deployment, or usability claim."
+}

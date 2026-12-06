@@ -1,0 +1,236 @@
+{
+  "schema": "search-revision-session/v1",
+  "initial": {
+    "schema": "search-revision-audit/v1",
+    "context": "Synthetic portfolio; fixed eligibility and snapshot",
+    "mode": "portfolio",
+    "plans": [
+      {
+        "name": "original",
+        "ids": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "expanded",
+        "ids": [
+          "A",
+          "E",
+          "F",
+          "D"
+        ]
+      },
+      {
+        "name": "rocchio",
+        "ids": [
+          "C",
+          "E",
+          "G",
+          "B"
+        ]
+      },
+      {
+        "name": "alternate",
+        "ids": [
+          "A",
+          "B",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "known": [
+      {
+        "id": "A",
+        "label": 1,
+        "categories": []
+      },
+      {
+        "id": "B",
+        "label": 0,
+        "categories": []
+      },
+      {
+        "id": "C",
+        "label": 1,
+        "categories": []
+      },
+      {
+        "id": "D",
+        "label": 0,
+        "categories": []
+      }
+    ],
+    "settings": {
+      "tolerance": 0,
+      "identity": false
+    }
+  },
+  "policy": "estimated_winner",
+  "genesis_sha256": "463ed5c40833a438c5f78d06854bfc2fa1d8cd6a2e3d9d102e376575aa9f5265",
+  "events": [
+    {
+      "seq": 1,
+      "id": "E",
+      "label": 1,
+      "categories": [],
+      "target": "alternate",
+      "prev_sha256": "463ed5c40833a438c5f78d06854bfc2fa1d8cd6a2e3d9d102e376575aa9f5265",
+      "sha256": "d6bfeefc59938531fa23552f115fe5bbc3643ff829578f28a347911081229425"
+    },
+    {
+      "seq": 2,
+      "id": "F",
+      "label": 1,
+      "categories": [],
+      "target": "expanded",
+      "prev_sha256": "d6bfeefc59938531fa23552f115fe5bbc3643ff829578f28a347911081229425",
+      "sha256": "3a4f7da3ec438785aa3df50bd8157a304cdc06fe1b515b5f648cde550cef9a21"
+    }
+  ],
+  "head_sha256": "3a4f7da3ec438785aa3df50bd8157a304cdc06fe1b515b5f648cde550cef9a21",
+  "packet": {
+    "input": {
+      "schema": "search-revision-audit/v1",
+      "context": "Synthetic portfolio; fixed eligibility and snapshot",
+      "mode": "portfolio",
+      "plans": [
+        {
+          "name": "original",
+          "ids": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "name": "expanded",
+          "ids": [
+            "A",
+            "E",
+            "F",
+            "D"
+          ]
+        },
+        {
+          "name": "rocchio",
+          "ids": [
+            "C",
+            "E",
+            "G",
+            "B"
+          ]
+        },
+        {
+          "name": "alternate",
+          "ids": [
+            "A",
+            "B",
+            "F",
+            "G"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "id": "A",
+          "label": 1,
+          "categories": []
+        },
+        {
+          "id": "B",
+          "label": 0,
+          "categories": []
+        },
+        {
+          "id": "C",
+          "label": 1,
+          "categories": []
+        },
+        {
+          "id": "D",
+          "label": 0,
+          "categories": []
+        },
+        {
+          "id": "E",
+          "label": 1,
+          "categories": []
+        },
+        {
+          "id": "F",
+          "label": 1,
+          "categories": []
+        }
+      ],
+      "settings": {
+        "tolerance": 0,
+        "identity": false
+      }
+    },
+    "input_sha256": "63745a37eb885f5474795cc0084b2af65bc348790387d56c119d01b0d9e2c368",
+    "decision": {
+      "eligible": [
+        "original",
+        "expanded",
+        "rocchio",
+        "alternate"
+      ],
+      "incumbent_screened": 4,
+      "additional_screened": 2,
+      "remaining_eligible": 1,
+      "retained_observed_positives": [
+        "A",
+        "C",
+        "E",
+        "F"
+      ],
+      "status": "CERTIFIED",
+      "selected": "expanded",
+      "certified_regret": 0,
+      "incumbent_upper_loss": -1,
+      "upper_difference": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "known_count": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "safe": [
+        "original",
+        "expanded",
+        "rocchio",
+        "alternate"
+      ]
+    }
+  }
+}

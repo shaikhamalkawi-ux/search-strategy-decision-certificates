@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "source_wrappers": 18,
+  "publisher_members": 177,
+  "source_label_exclusion_ids": 166085,
+  "review_counts": {
+    "development": 26,
+    "external": 15
+  },
+  "records": {
+    "development": 169280,
+    "external": 51524
+  },
+  "positives": {
+    "development": 2834,
+    "external": 1354
+  },
+  "portfolios": 123,
+  "paths": 246,
+  "matched_plan_digests": 123,
+  "matched_trace_digests": 246,
+  "matched_cells": 4920,
+  "prefix_checks": 32919,
+  "summary": {
+    "development": {
+      "reviews": 26,
+      "cases": 78,
+      "baseline_added": 16189,
+      "target_added": 9835,
+      "incumbent_screening": 27120,
+      "wins": 22,
+      "ties": 4,
+      "losses": 0,
+      "added_saving": 0.3924887269133362,
+      "total_saving": 0.14671315430972778
+    },
+    "external": {
+      "reviews": 15,
+      "cases": 45,
+      "baseline_added": 4029,
+      "target_added": 2620,
+      "incumbent_screening": 8268,
+      "wins": 13,
+      "ties": 1,
+      "losses": 1,
+      "added_saving": 0.34971456937205264,
+      "total_saving": 0.11458079206310483
+    }
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "scope": "Raw replay of primary R18/R20 count objective at tolerance 3, not a new outcome or a replay of all secondary analyses"
+}

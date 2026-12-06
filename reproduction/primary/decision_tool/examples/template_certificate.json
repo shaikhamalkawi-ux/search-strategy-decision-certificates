@@ -1,0 +1,83 @@
+{
+  "input": {
+    "schema": "search-revision-audit/v1",
+    "context": "synthetic demo | frozen snapshot | fixed eligibility",
+    "mode": "pair",
+    "plans": [
+      {
+        "name": "original",
+        "ids": [
+          "record-01",
+          "record-02"
+        ]
+      },
+      {
+        "name": "revision",
+        "ids": [
+          "record-01",
+          "record-03"
+        ]
+      }
+    ],
+    "known": [
+      {
+        "id": "record-01",
+        "label": 1,
+        "categories": [
+          "rare"
+        ]
+      },
+      {
+        "id": "record-02",
+        "label": 0,
+        "categories": []
+      },
+      {
+        "id": "record-03",
+        "label": 1,
+        "categories": [
+          "rare"
+        ]
+      }
+    ],
+    "settings": {
+      "contract": "CA",
+      "categories": [
+        "rare"
+      ],
+      "target": null,
+      "error_budget": 0
+    }
+  },
+  "input_sha256": "3bd446d0908943e816f10ed0f172c84eb6fdf344c5de3c5456ff03b1cadac2f1",
+  "decision": {
+    "eligible": [
+      "original",
+      "revision"
+    ],
+    "incumbent_screened": 2,
+    "additional_screened": 1,
+    "remaining_eligible": 0,
+    "retained_observed_positives": [
+      "record-01",
+      "record-03"
+    ],
+    "status": "SWITCH",
+    "selected": "revision",
+    "bounds": [
+      {
+        "category": null,
+        "threshold": 1,
+        "lower": 1,
+        "upper": 1
+      },
+      {
+        "category": "rare",
+        "threshold": 0,
+        "lower": 1,
+        "upper": 1
+      }
+    ],
+    "identity_preserved": true
+  }
+}

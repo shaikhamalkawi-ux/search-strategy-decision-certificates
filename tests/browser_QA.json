@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "guided_example": "HOLD -> E=1 -> F=1 -> CERTIFIED expanded; regret 0, one unknown",
+  "secure_context_packet_export_tested": false,
+  "input_download_tested": true,
+  "scope": "DOM smoke test using local HTML injected into a blank browser page; HTTPS deployment not tested.",
+  "identity_mode": true,
+  "duplicate_input_rejected": true,
+  "mobile_horizontal_overflow": false,
+  "browser_page_errors": []
+}

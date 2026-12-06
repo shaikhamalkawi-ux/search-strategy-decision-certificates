@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "byte_identical_outputs": 23,
+  "byte_identical_zip_wrappers": 18,
+  "byte_identical_direct_workbooks": 5,
+  "source_payloads_verified": 182,
+  "negative_tests": [
+    "existing-output",
+    "wrong-wrapper-digest",
+    "corrupted-cache",
+    "missing-cache"
+  ],
+  "remote_reacquisition_tested": false
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "search-revision-audit/v1",
+  "context": "Synthetic portfolio; fixed eligibility and snapshot",
+  "mode": "portfolio",
+  "plans": [
+    {
+      "name": "original",
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "name": "expanded",
+      "ids": [
+        "A",
+        "E",
+        "F",
+        "D"
+      ]
+    },
+    {
+      "name": "rocchio",
+      "ids": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ]
+    },
+    {
+      "name": "alternate",
+      "ids": [
+        "A",
+        "B",
+        "F",
+        "G"
+      ]
+    }
+  ],
+  "known": [
+    {
+      "id": "A",
+      "label": 1,
+      "categories": []
+    },
+    {
+      "id": "B",
+      "label": 0,
+      "categories": []
+    },
+    {
+      "id": "C",
+      "label": 1,
+      "categories": []
+    },
+    {
+      "id": "D",
+      "label": 0,
+      "categories": []
+    }
+  ],
+  "settings": {
+    "tolerance": 0,
+    "identity": false
+  }
+}

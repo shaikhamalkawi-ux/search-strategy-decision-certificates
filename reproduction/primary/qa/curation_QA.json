@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "curated_function_count": 17,
+  "source_kit_manifest_checks": 9,
+  "decision_tool_manifest_checks": 20,
+  "reference_and_replay_csv_byte_identical": true,
+  "primary_cases_sha256": "21ef39d4608062b5f5bbb5287d563d2a5ab3eb3ed7c6cd36fcd413807580bd82",
+  "source_restoration_regression": "PASS positive fixture; four negative cases rejected",
+  "synthetic_tool_session": "PASS 2 events",
+  "synthetic_pair_packet": "PASS",
+  "scientific_baseline_unchanged": true,
+  "r28_archive_sha256": "8795410758784952294da6243175805cdf06e4c54b421710171e8b4c8d37c7c4",
+  "remote_acquisition_tested": false,
+  "scope": "curated primary replay and synthetic tool, no public release or new scientific outcomes"
+}

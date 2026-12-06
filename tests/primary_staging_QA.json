@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "original_R30_manifest_entries": 48,
+  "source_restoration_fixture": "PASS; four negative cases rejected",
+  "original_synthetic_session": "PASS; two events",
+  "original_synthetic_pair_packet": "PASS",
+  "raw_empirical_replay_performed_now": false,
+  "release_rights_and_live_deployment_verified": false
+}
