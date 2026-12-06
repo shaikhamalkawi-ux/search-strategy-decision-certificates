@@ -1,0 +1,173 @@
+{
+  "example_files": {
+    "aouad_2024_certificate.json": "d3deb5b5a65593066e809ca7320c091c444ca5ef749c75cf7a8e78444e31251f",
+    "aouad_2024_initial.json": "ed01f33ce3f55efd5befb3a0fd1a7ab324cb735319f54d6055d9138f07450b87",
+    "aouad_2024_input.json": "2278fb8bc48b7b364953ac92dda0dad4a4f20c8cfbb97658f401299a89499126",
+    "pv_category_certificate.json": "5717b00e1a66e794ba0caa548ecffe9960af592e2858ffb573b6e7864a703a1a",
+    "pv_category_initial.json": "5d116e004f00652ff2b2395d36e8c7313b1af2a691ff89352fc367f3158a6a28",
+    "pv_category_input.json": "b243049c3ef5e03579f547f3fbcde4145d42a3183aec26546d7c8c7c06f06351"
+  },
+  "lineage": {
+    "legacy_prepare_input.py": {
+      "byte_identical": true,
+      "curated_sha256": "02c49aa007734f6a9a290ca5bc87820f48db632a8a258f7a576c68063a92c030",
+      "original_sha256": "02c49aa007734f6a9a290ca5bc87820f48db632a8a258f7a576c68063a92c030",
+      "scope": "Historical negative regression only; never use to prepare operational inputs."
+    },
+    "packet_checks.py": {
+      "ast_parity": true,
+      "curated_sha256": "3ce4e6b02a52780cfd664f248af8a8891a0c843321f8d68fc6a3b0aff6d1d9d2",
+      "functions": [
+        "rows",
+        "lines",
+        "lab",
+        "inp",
+        "write",
+        "portfolio",
+        "boolean",
+        "exhaustive",
+        "malformed"
+      ],
+      "original_sha256": "4cd1d1c14093e826406058b59f1435caff77b5d45bdeea8e2c803256dce4dbcd"
+    },
+    "replay.py": {
+      "ast_parity": true,
+      "curated_sha256": "f16b7ed3b9af58c2d14f4833e0181e62a049bb9eee9de6da64cbf1af28e5cb03",
+      "functions": [
+        "read_lines",
+        "case",
+        "run_one"
+      ],
+      "original_sha256": "ec46f0ba5a02d8260874c882a7e1aa6b4c22d09d2aca57185a81aebe864a680c"
+    },
+    "session_regression.py": {
+      "ast_parity": true,
+      "curated_sha256": "52166e4aa46a87d8e2e89797d060d683f0209feb461fd44f0e7264edbb1e1e4f",
+      "functions": [
+        "run",
+        "main"
+      ],
+      "original_sha256": "47e1aadf9d3339ef3fe5dab4f34b1a80c3f23c600c99a658b659694386e3b37d"
+    }
+  },
+  "primary_reference_cells": 4920,
+  "pv_example_sha256": "44425a075ea981a99563a26782eb5898fdf73ed5249521a9c08642cc2a00981e",
+  "r25": {
+    "boolean_replay": {
+      "contract_endpoints": 52600,
+      "contract_preceding_states": 24830,
+      "distinct_packet_states": 51734,
+      "error_endpoints": 52600,
+      "error_preceding_states": 25035,
+      "unique_pairs": 1957
+    },
+    "exhaustive": {
+      "pair_completions": 533624,
+      "pair_states": 1440,
+      "portfolio_completions": 2908,
+      "portfolio_states": 1463
+    },
+    "external_replay": {
+      "case_count": 45,
+      "endpoints": 2160,
+      "example": {
+        "additional_screened": 6,
+        "certified_regret": 3,
+        "eligible": [
+          "BM25_TITLE",
+          "BM25_EXPANSION",
+          "ROCCHIO",
+          "TFIDF_TITLE_SHARED_PREFIX"
+        ],
+        "incumbent_screened": 50,
+        "incumbent_upper_loss": 0,
+        "known_count": [
+          9,
+          8,
+          8,
+          9
+        ],
+        "remaining_eligible": 30,
+        "retained_observed_positives": 10,
+        "safe": [
+          "BM25_TITLE",
+          "TFIDF_TITLE_SHARED_PREFIX"
+        ],
+        "selected": "TFIDF_TITLE_SHARED_PREFIX",
+        "status": "CERTIFIED",
+        "upper_difference": [
+          [
+            0,
+            5,
+            22,
+            22
+          ],
+          [
+            1,
+            0,
+            21,
+            21
+          ],
+          [
+            1,
+            4,
+            0,
+            4
+          ],
+          [
+            0,
+            3,
+            3,
+            0
+          ]
+        ]
+      },
+      "label_occurrences": 116399,
+      "preceding_hold_states": 798
+    },
+    "rejected_invalid_or_mutated_packets": 33,
+    "status": "PASS"
+  },
+  "r26_policy_summary": {
+    "development": {
+      "exact_ordered_recommendations": 99958,
+      "independent_checkpoint_checks": 1554,
+      "paths": 1248,
+      "policy_breakdown": {
+        "estimated_effort": 624,
+        "estimated_winner": 624
+      }
+    },
+    "external": {
+      "exact_ordered_recommendations": 28551,
+      "independent_checkpoint_checks": 755,
+      "paths": 720,
+      "policy_breakdown": {
+        "estimated_effort": 360,
+        "estimated_winner": 360
+      }
+    }
+  },
+  "r26_session": {
+    "archived_disclosures": 40,
+    "archived_sessions": 17,
+    "cli_workflows": 2,
+    "malformed_session_rejections": 16,
+    "prefix_resume_roundtrips": 132,
+    "status": "PASS",
+    "strict_import_rejections": 12,
+    "synthetic_disclosures": 99,
+    "synthetic_pair_sessions": 80,
+    "synthetic_portfolio_sessions": 200,
+    "verified_predecessor_defects": 2
+  },
+  "tool_hashes": {
+    "audit_packet.py": "007f846009cadb2914e465d3f3c4379d48cb743f95484f004ab017aca5201b83",
+    "prepare_input.py": "e4e6db28b62225c5afebd32b99ba106e4fc5b0b02582186002851bd12f04eb46",
+    "session.py": "b2900071bcdda2e5c2e13a8dc1d5777af086741367bd27f1f52bb96804b873d7",
+    "target_policy.py": "55e0c2440ef4bc3ebab07a508da8376a440928021b29b91c5b9c51de0ea5c124",
+    "verify_packet.py": "79f768a9d9e602f116c7158ed40e17986a03a1dbbbaf9c3976e21f25349960d2",
+    "verify_session.py": "7a669938a221220fee538c6f1f041784d180a78edf60c5f305087e6bfe911be6",
+    "workflow.py": "a33e7a67324c105aa9030537f3b518a42571dbe6f0445dc5e54048aeec806584"
+  }
+}

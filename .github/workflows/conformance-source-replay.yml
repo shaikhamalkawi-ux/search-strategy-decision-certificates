@@ -1,0 +1,38 @@
+name: Primary and packet-session source-only replay
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'reproduction/conformance/**'
+      - '.github/workflows/conformance-source-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconstruct-and-verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Check out exact revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Match frozen Python runtime
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Install pinned direct dependencies
+        run: python -m pip install -r reproduction/primary/requirements.txt -r reproduction/boolean/requirements.txt
+      - name: Reconstruct original inputs and verify primary, packet and session commitments
+        run: |
+          set -eu
+          if ! python reproduction/conformance/run_conformance.py --download --out "$RUNNER_TEMP/conformance" > "$RUNNER_TEMP/conformance.log" 2>&1; then
+            echo 'Source or verification gate failed. Record-level diagnostic output is intentionally not published.'
+            exit 1
+          fi
+          cat "$RUNNER_TEMP/conformance/QA.json"

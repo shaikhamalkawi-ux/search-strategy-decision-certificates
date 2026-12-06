@@ -1,0 +1,144 @@
+{
+  "boolean_source": "verified local reconstructed result files",
+  "primary": {
+    "matched_cells": 4920,
+    "paths": 246,
+    "prefix_checks": 32919,
+    "summary": {
+      "development": {
+        "baseline_added": 16189,
+        "cases": 78,
+        "incumbent_screening": 27120,
+        "losses": 0,
+        "reviews": 26,
+        "target_added": 9835,
+        "ties": 4,
+        "wins": 22
+      },
+      "external": {
+        "baseline_added": 4029,
+        "cases": 45,
+        "incumbent_screening": 8268,
+        "losses": 1,
+        "reviews": 15,
+        "target_added": 2620,
+        "ties": 1,
+        "wins": 13
+      }
+    }
+  },
+  "r25": {
+    "boolean_replay": {
+      "contract_endpoints": 52600,
+      "contract_preceding_states": 24830,
+      "distinct_packet_states": 51734,
+      "error_endpoints": 52600,
+      "error_preceding_states": 25035,
+      "unique_pairs": 1957
+    },
+    "exhaustive": {
+      "pair_completions": 533624,
+      "pair_states": 1440,
+      "portfolio_completions": 2908,
+      "portfolio_states": 1463
+    },
+    "external_replay": {
+      "case_count": 45,
+      "endpoints": 2160,
+      "example": {
+        "additional_screened": 6,
+        "certified_regret": 3,
+        "eligible": [
+          "BM25_TITLE",
+          "BM25_EXPANSION",
+          "ROCCHIO",
+          "TFIDF_TITLE_SHARED_PREFIX"
+        ],
+        "incumbent_screened": 50,
+        "incumbent_upper_loss": 0,
+        "known_count": [
+          9,
+          8,
+          8,
+          9
+        ],
+        "remaining_eligible": 30,
+        "retained_observed_positives": 10,
+        "safe": [
+          "BM25_TITLE",
+          "TFIDF_TITLE_SHARED_PREFIX"
+        ],
+        "selected": "TFIDF_TITLE_SHARED_PREFIX",
+        "status": "CERTIFIED",
+        "upper_difference": [
+          [
+            0,
+            5,
+            22,
+            22
+          ],
+          [
+            1,
+            0,
+            21,
+            21
+          ],
+          [
+            1,
+            4,
+            0,
+            4
+          ],
+          [
+            0,
+            3,
+            3,
+            0
+          ]
+        ]
+      },
+      "label_occurrences": 116399,
+      "preceding_hold_states": 798
+    },
+    "rejected_invalid_or_mutated_packets": 33
+  },
+  "r26_policy": {
+    "development": {
+      "exact_ordered_recommendations": 99958,
+      "independent_checkpoint_checks": 1554,
+      "paths": 1248,
+      "policy_breakdown": {
+        "estimated_effort": 624,
+        "estimated_winner": 624
+      }
+    },
+    "external": {
+      "exact_ordered_recommendations": 28551,
+      "independent_checkpoint_checks": 755,
+      "paths": 720,
+      "policy_breakdown": {
+        "estimated_effort": 360,
+        "estimated_winner": 360
+      }
+    }
+  },
+  "r26_session": {
+    "archived_disclosures": 40,
+    "archived_sessions": 17,
+    "cli_workflows": 2,
+    "malformed_session_rejections": 16,
+    "prefix_resume_roundtrips": 132,
+    "scope": "scripted, retrospective operational conformance; not human usability, not a new retrieval experiment",
+    "status": "PASS",
+    "strict_import_rejections": 12,
+    "synthetic_disclosures": 99,
+    "synthetic_pair_sessions": 80,
+    "synthetic_portfolio_sessions": 200,
+    "verified_predecessor_defects": 2
+  },
+  "scope": "Previously frozen packet and session conformance, not a new human or retrieval study. Legacy archive-manifest metadata is not reproduced from source-only regenerated inputs. No private examples distributed.",
+  "source": {
+    "mode": "private archived-plan fixture only"
+  },
+  "status": "PASS"
+}

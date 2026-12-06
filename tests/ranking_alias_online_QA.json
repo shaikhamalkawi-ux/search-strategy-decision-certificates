@@ -1,0 +1,42 @@
+{
+  "alias": {
+    "N": 51505,
+    "P": 1354,
+    "five_output_commitments": "PASS",
+    "independent_direct_states": 6615,
+    "primary_rows": 2160,
+    "recomputed_changed_reviews": 8,
+    "removed_aliases": 19,
+    "removed_positives": 0,
+    "reviews": 15,
+    "sensitivity_rows": 2160
+  },
+  "commit": "7f5818480b3e3046f2f6c230cc19550584613cce",
+  "comparison_rule": "Exact canonical traces, exact CSV order and non-fractional fields; named fractional columns quantized to 11 decimal places as specified before replay.",
+  "job_id": 146199321823,
+  "publisher_members": 177,
+  "ranking": {
+    "canonical_trace_rows": {
+      "R14_cold_screening_trace.jsonl.gz": 156,
+      "R14_warm_ranked_prefixes.jsonl.gz": 390
+    },
+    "cold_comparisons": 468,
+    "cold_methods": 6,
+    "positive_occurrences": 2834,
+    "record_occurrences": 169280,
+    "reviews": 26,
+    "table_cells": {
+      "R14_cold_per_review.csv": 5148,
+      "R14_cold_summary.csv": 180,
+      "SYNERGY_R8_certificate_replay.csv": 5070,
+      "SYNERGY_fixed_cost_benchmark.csv": 5460,
+      "SYNERGY_review_admission.csv": 520
+    },
+    "warm_certificate_agreement": 390,
+    "warm_paired_tests": 390
+  },
+  "run_id": 47686569128,
+  "run_url": "https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates/actions/runs/47686569128",
+  "scope": "Recorded from successful GitHub Actions run and job log; source reconstruction of previously frozen results, not new cohort admission or evidence of full bibliographic independence.",
+  "status": "PASS"
+}
