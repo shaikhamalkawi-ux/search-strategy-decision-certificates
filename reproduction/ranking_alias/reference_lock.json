@@ -1,0 +1,231 @@
+{
+  "alias": {
+    "doi_pmid_sensitivity.json": {
+      "sha256": "43c522dc14be553b2e4ed3685e557c95d4f8957c3144a3ea3948a7eaf9b9ace5"
+    },
+    "doi_pmid_sensitivity_per_case.csv": {
+      "cells": 49680,
+      "columns": [
+        "review_id",
+        "budget_fraction",
+        "N",
+        "P",
+        "k",
+        "objective",
+        "tolerance",
+        "policy",
+        "M",
+        "nontrivial",
+        "eligible_plans",
+        "screened",
+        "total_screened",
+        "half_screened",
+        "half_certificate",
+        "half_met",
+        "certified_regret",
+        "realized_regret",
+        "selected",
+        "incumbent_hits",
+        "selected_hits",
+        "best_hits",
+        "observed_new_positives"
+      ],
+      "fractional_columns": [],
+      "rows": 2160,
+      "sha256": "74e1e22134f5aede38b85a03369664101f9fbdbdfadb97a4b6baf0fff683ac4e"
+    },
+    "doi_pmid_sensitivity_summary.csv": {
+      "cells": 1536,
+      "columns": [
+        "objective",
+        "tolerance",
+        "policy",
+        "scope",
+        "reviews",
+        "cases",
+        "M",
+        "k",
+        "screened",
+        "greedy_screened",
+        "added_saving_vs_greedy",
+        "total_saving_vs_greedy",
+        "half_met",
+        "wins",
+        "ties",
+        "losses"
+      ],
+      "fractional_columns": [
+        "added_saving_vs_greedy",
+        "total_saving_vs_greedy"
+      ],
+      "rows": 96,
+      "sha256": "f5702718c38ee4d44058ae05b9965d76a674cd6744bb2a8169fa8a2c10d348c4"
+    },
+    "identifier_alias_diagnostic.csv": {
+      "cells": 135,
+      "columns": [
+        "review_id",
+        "N",
+        "P",
+        "nonempty_doi",
+        "nonempty_pmid",
+        "old_doi_alias",
+        "old_pmid_alias",
+        "union_alias",
+        "alias_positive"
+      ],
+      "fractional_columns": [],
+      "rows": 15,
+      "sha256": "1adb487b56b915d33cc96eaffd468b6ab0afd7578813bf1556f0846efd14fed0"
+    },
+    "identifier_alias_diagnostic.json": {
+      "sha256": "1d40769b30919bd9964ea3ac7ac150c5cb1aff84a7852e9963432782bb08afce"
+    }
+  },
+  "archives": {
+    "R14_notebook": "5f7223e2ea177c4c08bb0d5d633cacda36338ac3a506bf0acc08f7e302c8d0f0",
+    "R14_results": "fb74898b6f41276eeb9333d3c3505246aee0b0caa085c87fd9698de5478e031a",
+    "R20": "273e9e9c4ab72220e5515c62e89a6c3b1f4afa154369877c01ab37362bf867b2"
+  },
+  "lineage": {
+    "alias_keys.py": {
+      "R19_source_sha256": "929591156c37ffecc3769b9383b5e89b1718f8c301dbc880aee921010fb8fb9f",
+      "R20_source_sha256": "3201f23d7673cf2a3b97e95b6d65b25b45de99d3f812314c4b598c1c34335034",
+      "original_ast_parity": true,
+      "sha256": "5161b8d41b0e825c93c09702eca6e148638fd0b43c95f23f1f3b4f5c99735cf8"
+    },
+    "ranking_r14.py": {
+      "original_ast_parity": true,
+      "sha256": "c448cfaffdc2a2a00a29734d224c532e349bee916918b957c925262d95bfea0e"
+    }
+  },
+  "precision": "Exact row order and columns, exact non-fractional CSV cells, declared fractional columns decimal-quantized at 11 places (maximum same-bin difference 1e-11). Exact canonical JSON trace content, not gzip serialization.",
+  "ranking": {
+    "R14_cold_per_review.csv": {
+      "cells": 5148,
+      "columns": [
+        "review_id",
+        "method",
+        "N",
+        "P",
+        "budget_fraction",
+        "screening_count",
+        "included_hits",
+        "recall",
+        "seed_discovery_count",
+        "seed_ready_at_budget",
+        "common_initial_screen_count"
+      ],
+      "fractional_columns": [
+        "recall"
+      ],
+      "rows": 468,
+      "sha256": "289ad364900f7fb030d9eceece5954d11b3e23b07718b6755155076d378e7299"
+    },
+    "R14_cold_screening_trace.jsonl.gz": {
+      "rows": 156,
+      "sha256": "11338f89aad619dff340a9aad53b9a2b0bb4447bea3f92b8904c1b75f8a7b2b0"
+    },
+    "R14_cold_summary.csv": {
+      "cells": 180,
+      "columns": [
+        "method",
+        "budget_fraction",
+        "review_count",
+        "macro_recall",
+        "macro_delta_vs_bm25",
+        "wins",
+        "ties",
+        "losses",
+        "seed_ready_reviews",
+        "screening_total"
+      ],
+      "fractional_columns": [
+        "macro_recall",
+        "macro_delta_vs_bm25"
+      ],
+      "rows": 18,
+      "sha256": "828c823626d9300e4b2114c66c3d10b0d10ab20fc974cf3f7eac275fefaa95a7"
+    },
+    "R14_warm_ranked_prefixes.jsonl.gz": {
+      "rows": 390,
+      "sha256": "fe15eee4f3ee9d4da1df051c3da22c0782e7dfd868b1dd0faebb4edfae39a661"
+    },
+    "SYNERGY_R8_certificate_replay.csv": {
+      "cells": 5070,
+      "columns": [
+        "review_id",
+        "seed",
+        "budget_fraction",
+        "added_records",
+        "lost_included",
+        "gained_included",
+        "delta",
+        "decision",
+        "screened_added",
+        "avoided_added",
+        "lower_at_stop",
+        "upper_at_stop",
+        "decision_correct"
+      ],
+      "fractional_columns": [],
+      "rows": 390,
+      "sha256": "ae4bd0cb94ebe76c61fe28a479e7ec93819981fad820385a0bb762b65b86e153"
+    },
+    "SYNERGY_fixed_cost_benchmark.csv": {
+      "cells": 5460,
+      "columns": [
+        "review_id",
+        "seed",
+        "seed_ids",
+        "baseline_terms",
+        "added_terms",
+        "test_records",
+        "test_included",
+        "budget_fraction",
+        "screening_count_each",
+        "baseline_included_hits",
+        "expansion_included_hits",
+        "baseline_recall",
+        "expansion_recall",
+        "delta_recall"
+      ],
+      "fractional_columns": [
+        "baseline_recall",
+        "expansion_recall",
+        "delta_recall"
+      ],
+      "rows": 390,
+      "sha256": "6cf52036a83651746331b0496b74cf6246c53744589b29a42f436c8ae83999cc"
+    },
+    "SYNERGY_review_admission.csv": {
+      "cells": 520,
+      "columns": [
+        "review_id",
+        "status",
+        "label_rows",
+        "label_columns",
+        "unique_binary_ids",
+        "positive_labels",
+        "unknown_label_rows",
+        "invalid_id_rows",
+        "duplicate_label_rows",
+        "review_title",
+        "works_seen",
+        "duplicate_joined_works",
+        "joined_ids",
+        "joined_positive",
+        "unmatched_label_ids",
+        "unmatched_positive",
+        "usable_joined_ids",
+        "usable_positive",
+        "excluded_empty_text",
+        "reason"
+      ],
+      "fractional_columns": [],
+      "rows": 26,
+      "sha256": "7ca71b87a2bdee28a5374f27edeb3bf7e10fe0f37658e9b4747622757ee83f92"
+    }
+  },
+  "schema": "ranking-alias-reference/v1"
+}

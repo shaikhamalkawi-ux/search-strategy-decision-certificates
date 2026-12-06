@@ -1,0 +1,59 @@
+{
+  "exact_feasible_targets": 1580,
+  "independent_prefix_checks": {
+    "development_prefixes": 101206,
+    "external_prefixes": 118559
+  },
+  "infeasible_targets": 910,
+  "matched_reference_rows": {
+    "r17_oracle_rows": 780,
+    "r17_targets": 2490,
+    "r18_rows": 1248,
+    "r18_summary": 32,
+    "r18_traces": 1248,
+    "r19_rows": 2160,
+    "r19_summary": 96,
+    "r19_traces": 2160
+  },
+  "scope": "Frozen R17 minimum and all R18/R19 portfolio audit results; not a new cohort or human study. Witness identities are not distributed.",
+  "source": {
+    "historical_label_ids": 166085,
+    "mode": "publisher download",
+    "positives": {
+      "development": 2834,
+      "external": 1354
+    },
+    "publisher_members": 177,
+    "records": {
+      "development": 169280,
+      "external": 51524
+    },
+    "source_wrappers": 18
+  },
+  "status": "PASS",
+  "synthetic": {
+    "r17": {
+      "binary_completions": 3480,
+      "fixtures": 320,
+      "reveal_subsets": 1221,
+      "status": "PASS",
+      "targets": 1067
+    },
+    "r18": {
+      "binary_completions": 16486,
+      "prefix_noninterference": 252,
+      "runs": 3840,
+      "states": 4142,
+      "status": "PASS"
+    }
+  },
+  "workflow": {
+    "commit": "c36749563b400907b952d5bc1d3f189ee68c896e",
+    "conclusion": "success",
+    "date_utc": "2026-12-06",
+    "evidence": "Verified completed job and final QA JSON in GitHub Actions logs.",
+    "job_id": 146194150913,
+    "run_id": 47684911526,
+    "url": "https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates/actions/runs/47684911526"
+  }
+}
