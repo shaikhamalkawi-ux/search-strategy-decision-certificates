@@ -52,3 +52,7 @@ The repository contents are publicly readable. An OSI-approved code licence (MIT
 ### Presentation verification
 
 A private archive-to-presentation replay verified all 21 tables and 3 figures in R32-EP4, including 23/23 external files and all 92 inline table body cells. See the [receipt](tests/presentation_asset_QA.json) and [coverage map](docs/MANUSCRIPT_COVERAGE.md). This verifies the frozen results-to-display layer; the private manuscript and original result archives are not released here. It does not claim a public raw-source-to-PDF build.
+
+### Source-only conformance closure
+
+The [fresh publisher-source conformance replay](https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates/actions/runs/47688062632) passed: 177 publisher members, 18 ranking wrappers, direct acquisition of the five Boolean workbooks, 246 primary paths (4,920 fields), 2,160 external certificate endpoints, 105,200 Boolean endpoints, 128,509 ordered recommendations, and 132 resume round trips. The [coverage inventory](docs/MANUSCRIPT_COVERAGE.md) maps the 24 display assets to verified computation routes. The private archive-to-presentation verification is a separate gate, now PASS. This is not a claim of a public raw-source-to-PDF build, prospective human evaluation, full bibliographic independence, licence approval, DOI deposit, or manuscript acceptance.

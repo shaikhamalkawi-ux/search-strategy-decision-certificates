@@ -1,6 +1,6 @@
 document,display,anchor,asset,source_stage,workflow,verification_run,coverage,description,presentation_verification
 Main,Table 1,tab:ranking,ranking.tex,R14,ranking_alias,47686569128,PASS computation,Six-order archive-specific ranking comparison,PASS private archive replay: byte-identical
-Main,Table 2,tab:primary,primary.tex,R18/R19/R30,portfolio_full; conformance,47684911526; PENDING,"PASS primary computation via full replay; direct primary-case checker local PASS, online gate pending",Matched primary count comparison,PASS private archive replay: byte-identical
+Main,Table 2,tab:primary,primary.tex,R18/R19/R30,portfolio_full; conformance,47684911526; 47688062632,PASS primary computation and direct primary-case checker from publisher sources,Matched primary count comparison,PASS private archive replay: byte-identical
 Main,Figure 1,fig:cost,costs.pdf,R17/R18/R19,portfolio_full,47684911526,PASS computation,Additional count costs and hindsight minimum,PASS private archive replay: byte-identical
 Main,Figure 2,fig:review,external_review_savings.pdf,R19/R24,cost_dependence,47682273737,PASS computation,External review-level paired differences,PASS private archive replay: byte-identical
 Main,Table 3,tab:domainrobust,domain_robustness.tex,R24,cost_dependence,47682273737,PASS computation,Domain-stratified cost sensitivity,PASS private archive replay: byte-identical
@@ -18,8 +18,8 @@ Supplement,Table S7,(inline/caption),label_error.tex,R22,boolean,47680793158,PAS
 Supplement,Table S8,(inline/caption),cost_robustness.tex,R23,cost_dependence,47682273737,PASS computation,Hypothetical weighted costs,PASS private archive replay: byte-identical
 Supplement,Table S9,(inline/caption),subgroup_robustness.tex,R24,cost_dependence,47682273737,PASS computation,Subgroup sensitivity,PASS private archive replay: byte-identical
 Supplement,Table S10,(inline/caption),deletion_robustness.tex,R24,cost_dependence,47682273737,PASS computation,Review-deletion sensitivity,PASS private archive replay: byte-identical
-Supplement,Table S11,(inline/caption),inline,R25,conformance,PENDING,PASS local conformance; fresh source-only gate pending,Packet conformance,PASS private archive replay: inline body cells
-Supplement,Table S12,tab:sessionQA,inline,R26,conformance,PENDING,PASS local conformance; fresh source-only gate pending,Resumable session conformance,PASS private archive replay: inline body cells
+Supplement,Table S11,(inline/caption),inline,R25,conformance,47688062632,PASS local and fresh publisher-source conformance,Packet conformance,PASS private archive replay: inline body cells
+Supplement,Table S12,tab:sessionQA,inline,R26,conformance,47688062632,PASS local and fresh publisher-source conformance,Resumable session conformance,PASS private archive replay: inline body cells
 Supplement,Table S13,tab:clefstrata,clef_strata.tex,R31,clef,47661300122,PASS computation,CLEF cap/type strata,PASS private archive replay: byte-identical
 Supplement,Table S14,tab:clefdep,clef_dependence.tex,R31,clef,47661300122,PASS computation,CLEF overlap components,PASS private archive replay: byte-identical
 Supplement,Table S15,tab:cleftopics,clef_topics.tex,R31,clef,47661300122,PASS computation,All CLEF topics,PASS private archive replay: byte-identical
