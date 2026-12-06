@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "evidence_source": "Observed GitHub Actions run conclusion and job log; fresh online source reconstruction, not private projection replay",
+  "run_id": 47661300122,
+  "job_id": 146119208833,
+  "commit": "51747f49c3add721f48fe0efae5d00305d946f98",
+  "run_url": "https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates/actions/runs/47661300122",
+  "runner": "ubuntu-24.04",
+  "python": "3.13.5",
+  "completed_utc": "2026-12-06T14:32:40Z",
+  "source_files": 38,
+  "topics": 28,
+  "paired_rows": 336,
+  "policy_trajectories": 420,
+  "independent_prefix_checks": 17938,
+  "certificate_errors": 0,
+  "output_hash_checks": {
+    "admission.csv": true,
+    "dependence_sensitivity.csv": true,
+    "overlap.json": true,
+    "per_case.csv": true,
+    "primary_by_budget.csv": true,
+    "primary_leave_one_out.csv": true,
+    "primary_review_costs.csv": true,
+    "projection_digests.csv": true,
+    "source_registry.csv": true,
+    "summary.csv": true,
+    "trace_hashes.csv": true
+  },
+  "prior_gate": {
+    "label_rows": 227080,
+    "label_tables": 41,
+    "prior_pmid_sha256": "e56b66364927a28f2a159237844b947b458d8985b895b5b815c26f243be250af",
+    "registry_rows": 1255,
+    "source_members": 83,
+    "unique_pmid": 125882,
+    "valid_pmid_rows": 127718
+  },
+  "scope_limit": "Only R31 CLEF source-only replay; no claim of all R32 secondary analyses, complete historical disjointness, or retrieval training reproduction."
+}
