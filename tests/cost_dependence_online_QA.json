@@ -1,0 +1,37 @@
+{
+  "admission_parity": 15,
+  "commit": "1952e65f8e777aa5f51f1405948326203ab7166e",
+  "deletion_subsets": 575,
+  "job_id": 146185846911,
+  "plan_parity": 45,
+  "r23_independent_QA": {
+    "cost_scalar_checks": 2835,
+    "direct_states": 26054,
+    "paths": 315
+  },
+  "r23_output_hashes": {
+    "expected": 6,
+    "matched": 6
+  },
+  "r24_independent_QA": {
+    "aggregate_fields": 13230,
+    "aggregate_rows": 882,
+    "trace_cost_fields": 3780,
+    "trace_labels": 25739
+  },
+  "r24_non_QA_output_hashes": {
+    "expected": 12,
+    "matched": 12
+  },
+  "r24_scientific_QA_fields_match": true,
+  "run_id": 47682273737,
+  "scope": "Fresh online reconstruction of the exact frozen R23/R24 external panel, verified via completed job and actual logs. Not a new independent cohort or human-time measurement.",
+  "source_archives": 15,
+  "source_members": {
+    "external": 45,
+    "historical_label": 26
+  },
+  "status": "PASS",
+  "trace_parity": 270,
+  "url": "https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates/actions/runs/47682273737"
+}
