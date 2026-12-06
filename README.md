@@ -56,3 +56,7 @@ A private archive-to-presentation replay verified all 21 tables and 3 figures in
 ### Source-only conformance closure
 
 The [fresh publisher-source conformance replay](https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates/actions/runs/47688062632) passed: 177 publisher members, 18 ranking wrappers, direct acquisition of the five Boolean workbooks, 246 primary paths (4,920 fields), 2,160 external certificate endpoints, 105,200 Boolean endpoints, 128,509 ordered recommendations, and 132 resume round trips. The [coverage inventory](docs/MANUSCRIPT_COVERAGE.md) maps the 24 display assets to verified computation routes. The private archive-to-presentation verification is a separate gate, now PASS. This is not a claim of a public raw-source-to-PDF build, prospective human evaluation, full bibliographic independence, licence approval, DOI deposit, or manuscript acceptance.
+
+## Editorial figure map
+
+For the five-figure EP7 editorial layout, see [the updated figure-to-evidence map](docs/FIGURE_MAP_EP7.md). The EP4 coverage inventory remains a historical record of the original presentation. No computational workflow or result changed.
