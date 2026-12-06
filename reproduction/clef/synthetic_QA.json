@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "scope": "synthetic parser, exact projection, source-hash and fail-closed fixtures only; real acquisition and full historical gate separately required",
+  "negative_cases": 11
+}

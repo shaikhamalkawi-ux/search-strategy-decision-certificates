@@ -1,0 +1,39 @@
+path,bytes,git_sha
+2019-TAR/Task2/Testing/DTA/qrels/full.test.dta.content.2019.qrels,1007193,1d899805510352bbce26ea039b6dbb6d69d2086e
+2019-TAR/Task2/Testing/DTA/topics/CD008874,34040,07af368618e22ea8099cd4dd8edcf4800b65dc44
+2019-TAR/Task2/Testing/DTA/topics/CD009044,45478,f5d5141a90a6df3fc5e8fee6e5e49ece093238ad
+2019-TAR/Task2/Testing/DTA/topics/CD011686,134399,5c1c9b836ad1c5267146f7c59864ccb48869cd60
+2019-TAR/Task2/Testing/DTA/topics/CD012080,92210,3d8d8ab919a474f6752b4318c27fb2ee86cad588
+2019-TAR/Task2/Testing/DTA/topics/CD012233,7120,0d8d053565c5811275c395438f18a740f50202eb
+2019-TAR/Task2/Testing/DTA/topics/CD012567,93817,39d8211d5a049eb3680c11c631426b75586a8bab
+2019-TAR/Task2/Testing/DTA/topics/CD012669,20095,01470c6c87df9e7b832d472dd5ab22435ef98a67
+2019-TAR/Task2/Testing/DTA/topics/CD012768,3258,079461676e84e7cd8a1fb8012c39d7b65c886fda
+2019-TAR/Task2/Testing/Intervention/qrels/full.test.intervention.content.2019.qrels,1427864,6970f3c584f5980d853c633661836e1c36c1e628
+2019-TAR/Task2/Testing/Intervention/topics/CD000996,4473,43727326def17a07028968d6e6af8a1bd2ed339a
+2019-TAR/Task2/Testing/Intervention/topics/CD001261,8260,d461a94f0a08e4ef979154f88b6eb67d162d3f00
+2019-TAR/Task2/Testing/Intervention/topics/CD004414,5248,6c04cb80c3bd53ce28711896a7f7f3a262bb42b4
+2019-TAR/Task2/Testing/Intervention/topics/CD006468,54319,a7f494a753c370883b6ea4403254627cb8ce1897
+2019-TAR/Task2/Testing/Intervention/topics/CD007867,13737,ade8b7574ed2da955f0011eecc4fadea7449364d
+2019-TAR/Task2/Testing/Intervention/topics/CD009069,25061,c0be5a6698f2c5edac9275275c7dc6ba953a2ec8
+2019-TAR/Task2/Testing/Intervention/topics/CD009642,26987,50307df14d4fd956341f493fe5ae5908f9f29db4
+2019-TAR/Task2/Testing/Intervention/topics/CD010038,125220,7de8de7f02e7d76eb769b025ca93eced285dc2f2
+2019-TAR/Task2/Testing/Intervention/topics/CD010239,3438,9f158eee10350ddeb17950cc57c0d3bd0b6b62a3
+2019-TAR/Task2/Testing/Intervention/topics/CD010558,40470,475749dfe115cb6bc8cfe456d23dcc4ce7405f21
+2019-TAR/Task2/Testing/Intervention/topics/CD010753,37624,d686214b9f580f034f5234182a135f9143b7c9a9
+2019-TAR/Task2/Testing/Intervention/topics/CD011140,5015,cc41a6f910a53f7e67cde9d10abbb2a3de3d22f9
+2019-TAR/Task2/Testing/Intervention/topics/CD011571,2607,5c8bf9f16f2b2793e3b15667a55c9b54a2c69c69
+2019-TAR/Task2/Testing/Intervention/topics/CD011768,126870,b20c88125b9223b925e4acd4b001749ab67a7c83
+2019-TAR/Task2/Testing/Intervention/topics/CD011977,4002,f9d129def2e743ec70864e374bd6aa7b97405b72
+2019-TAR/Task2/Testing/Intervention/topics/CD012069,53268,0305b908afc84881be31af26b042251fe8372d8f
+2019-TAR/Task2/Testing/Intervention/topics/CD012164,1817,3109aed8d34a4db4cbeee78dc581107d771c5296
+2019-TAR/Task2/Testing/Intervention/topics/CD012342,35805,fb41e1aaa7420b3a49159c43c3f718d8b050e138
+2019-TAR/Task2/Testing/Intervention/topics/CD012455,22746,0642b9bf69f620d7d074b0bfea858c0158900b18
+2019-TAR/Task2/Testing/Intervention/topics/CD012551,9145,8627bf5b27f5d936f67ff576eb7fb0d6d0280834
+2019-TAR/participant-runs/Runs/University of Sheffield/DTA/DTA_sheffield-Chi-Squared,1703268,64b51964f2ad994fb4600589cd7a9bc69f717142
+2019-TAR/participant-runs/Runs/University of Sheffield/DTA/DTA_sheffield-Log_Likelihood,1796771,54bc80a2d2973a67789095af04bdf814886469e6
+2019-TAR/participant-runs/Runs/University of Sheffield/DTA/DTA_sheffield-Odds_Ratio,1675550,f0f5883a01a3c9167a2c6bd7cc812e21574d0872
+2019-TAR/participant-runs/Runs/University of Sheffield/DTA/DTA_sheffield-baseline,1610920,9edbe763090ed18bdca8c83f9cdfabc39b902692
+2019-TAR/participant-runs/Runs/University of Sheffield/Intervention/Intervention_sheffield-Chi_Squared,2336402,270640cd0ce8341d0635d55008020fa5becd2cb6
+2019-TAR/participant-runs/Runs/University of Sheffield/Intervention/Intervention_sheffield-Log_likelihood,2469357,713c66848f2b2633ee2de84cbd33db776f6aa7ec
+2019-TAR/participant-runs/Runs/University of Sheffield/Intervention/Intervention_sheffield-Odds_Ratio,2301543,c97ad8dfe97048761bcdd7737cd5265cd4ba3e95
+2019-TAR/participant-runs/Runs/University of Sheffield/Intervention/Intervention_sheffield-baseline,2207070,c3a891daf31d9045dcf24209ae6853800a726408

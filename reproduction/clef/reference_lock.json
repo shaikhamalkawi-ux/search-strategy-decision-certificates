@@ -1,0 +1,200 @@
+{
+  "expected_outputs": {
+    "admission.csv": "9aeab41d89d1db4da993a85d8f06cea15e6a948b5a17a462255d2d52e465a0b9",
+    "dependence_sensitivity.csv": "650ce86536bc1f409fdd23ae873dfb8d685561b09e728e5a4b5f32deda501de8",
+    "overlap.json": "d784a37cf8690f33b539ec4e1ec8c45398b6ff9a829e0fc846fd6778386b11ff",
+    "per_case.csv": "e4918625790422cd2ca5ad01511fe270084c922be5c87e7f80b8f2c7ff2c1b1e",
+    "primary_by_budget.csv": "7f4981a1b41d04959f92a784c98581546f842f9a65e70e8ca8468621a5ee3ce5",
+    "primary_leave_one_out.csv": "7d2431d65d202587d32380889d33047fde45fa791a68631465b0dbdf3041fc0c",
+    "primary_review_costs.csv": "cae22b731ef4a965c4b7bdc15a0294d649bd2905ed005687be304c6e27f4b63f",
+    "projection_digests.csv": "9e148bd32edd7d0bb8c04f54a56c486f680347c1bb5395a70761ed272a892428",
+    "source_registry.csv": "52d7571b248d2e49a4b027fa6a10863c55dd869acf7e45ca021e1307707a5935",
+    "summary.csv": "d740ef85f086170526137a6d1004e86e448b68951c5c7b4efa795db5997a2d70",
+    "trace_hashes.csv": "16df4fbe66c00747b2e25745110c849bda70a1f4641ac39fe51291e01e613e9a"
+  },
+  "matched_count": 1333,
+  "matched_digest": "48de957220580375e228a1be930c5d3ea6444d2e110fc86c0b4c89e823dfd76e",
+  "prior_gate": {
+    "label_rows": 227080,
+    "label_tables": 41,
+    "prior_pmid_sha256": "e56b66364927a28f2a159237844b947b458d8985b895b5b815c26f243be250af",
+    "registry_rows": 1255,
+    "source_members": 83,
+    "unique_pmid": 125882,
+    "valid_pmid_rows": 127718
+  },
+  "prior_registry_sha256": "d181f5e8eb3602d8f2482d18ff7f633898e48036c993b6f3c774c03308bc92c9",
+  "schema": "R31_source_reconstruction_reference/v1",
+  "source_bytes": 19572467,
+  "source_commit": "dbc13d02bb3e2f8ebc90e62ff47f5eb591e5ca20",
+  "topics": {
+    "CD000996": {
+      "domain": "Intervention",
+      "included": 6,
+      "projection_sha256": "fb72e86072be1be5efb22fe0626dddf2eb4f0f16406809478693bbe3238ab2d2",
+      "records": 281
+    },
+    "CD001261": {
+      "domain": "Intervention",
+      "included": 22,
+      "projection_sha256": "f68255e2d56fe8bee58f4ac1d532d0ca929ec61baaa57b184d50c204850ac5f6",
+      "records": 571
+    },
+    "CD004414": {
+      "domain": "Intervention",
+      "included": 7,
+      "projection_sha256": "f30654aa2710d2b791e17e0f9c30117c343a60659607c35b200faa81f55aafe4",
+      "records": 336
+    },
+    "CD006468": {
+      "domain": "Intervention",
+      "included": 12,
+      "projection_sha256": "232bc5b683c519726035c72b2fc64953e3f194db67c87fa668937e636b182d28",
+      "records": 3874
+    },
+    "CD007867": {
+      "domain": "Intervention",
+      "included": 9,
+      "projection_sha256": "b1a9e97c4230d54c5f60ba1c894a8d8065544aafc1655c5df06b8f300b380456",
+      "records": 943
+    },
+    "CD008874": {
+      "domain": "DTA",
+      "included": 110,
+      "projection_sha256": "648015a794ce337245f257b09ccac326ba02049f9b5426653e9a3838e6ea9639",
+      "records": 2382
+    },
+    "CD009044": {
+      "domain": "DTA",
+      "included": 1,
+      "projection_sha256": "cde3d2104ffd7a6f1bd8b41ac54df51a74ad78705cd22aa6ffde3dafd12fea1c",
+      "records": 3169
+    },
+    "CD009069": {
+      "domain": "Intervention",
+      "included": 5,
+      "projection_sha256": "2265c002475668a61eafe9dbc62dcfe63b87d93045a7044d8bc67bf8195ad3a3",
+      "records": 1757
+    },
+    "CD009642": {
+      "domain": "Intervention",
+      "included": 50,
+      "projection_sha256": "b018b38e4fc1f31464fd77b5e12dfa7096291ec1be50ed552ff8f91420efad68",
+      "records": 1922
+    },
+    "CD010038": {
+      "domain": "Intervention",
+      "included": 9,
+      "projection_sha256": "7296825dfd2ba4c8166f0fd15dc5265306742f18f0efa1309b6cdf846545465e",
+      "records": 8867
+    },
+    "CD010239": {
+      "domain": "Intervention",
+      "included": 10,
+      "projection_sha256": "450dbcf13f19a4a6443a4731d44ee14aeb950355a9b3998ea6229ec7ebbcd3d9",
+      "records": 224
+    },
+    "CD010558": {
+      "domain": "Intervention",
+      "included": 10,
+      "projection_sha256": "ad77d42bb673e7d65c1830facfd877e97d93df3b9312c5cac636598b4999a48b",
+      "records": 2815
+    },
+    "CD010753": {
+      "domain": "Intervention",
+      "included": 20,
+      "projection_sha256": "e92aa88cc2402fc5f1bc585f7a35746c87ef77a3d43c5e8901c467d80c13531a",
+      "records": 2539
+    },
+    "CD011140": {
+      "domain": "Intervention",
+      "included": 0,
+      "projection_sha256": "1481762e5cca9693c8e97d365e9bdd1ce0fe9df7ae101d1e3e81e5e3ff32f973",
+      "records": 289
+    },
+    "CD011571": {
+      "domain": "Intervention",
+      "included": 6,
+      "projection_sha256": "b790c4a0087dee3a0c6cc2f94f58d47b98c8262ec0bd42883fa2bba7dafd2785",
+      "records": 146
+    },
+    "CD011686": {
+      "domain": "DTA",
+      "included": 3,
+      "projection_sha256": "0b388662971fa91b0d0d0ad99c2d6f1f273994f1c7f91e358a2217bcf4c5806f",
+      "records": 9729
+    },
+    "CD011768": {
+      "domain": "Intervention",
+      "included": 25,
+      "projection_sha256": "0c1c56ed320ed1b5e1e34c1ed84af10c2acd4d4bc1dc950a1e50a5031ebd456d",
+      "records": 9160
+    },
+    "CD011977": {
+      "domain": "Intervention",
+      "included": 37,
+      "projection_sha256": "b7e1be386340858c92e7eb98c8c82ae02b0dbfa008eb4ca90ddd497ba6fdf4c4",
+      "records": 195
+    },
+    "CD012069": {
+      "domain": "Intervention",
+      "included": 245,
+      "projection_sha256": "9db3fc67be42de1cf14ff5a3650b4b935c5c2d42a28fa7dbe8d5fd7524fa6cdf",
+      "records": 3479
+    },
+    "CD012080": {
+      "domain": "DTA",
+      "included": 77,
+      "projection_sha256": "49ecb59e0313dc87a5f006c73336b1d0e0bb7e43b48acab1688af2781633f25c",
+      "records": 6643
+    },
+    "CD012164": {
+      "domain": "Intervention",
+      "included": 3,
+      "projection_sha256": "5bc54691064c64ae282b79c3047eb9954858a4ee1fa1cae16397e6e1fc6608de",
+      "records": 61
+    },
+    "CD012233": {
+      "domain": "DTA",
+      "included": 9,
+      "projection_sha256": "a044a406e4f39bc5711ae31fc31af2e542ffbacbd8d68334dc2176199a9c9b20",
+      "records": 472
+    },
+    "CD012342": {
+      "domain": "Intervention",
+      "included": 0,
+      "projection_sha256": "600a20fa3af2c4af9fa6c7d6b976068b09cfa49b7d64cdde34c8ff408f567349",
+      "records": 2353
+    },
+    "CD012455": {
+      "domain": "Intervention",
+      "included": 5,
+      "projection_sha256": "04ce6b72e40e4db70407d10324ab13a62996ec412a5c1b1c9c9d21bc330bd262",
+      "records": 1593
+    },
+    "CD012551": {
+      "domain": "Intervention",
+      "included": 29,
+      "projection_sha256": "b3143b0a46cc86b9ee88b7fbf6fbb274a03f784acc7f001693eb946ed9684d1d",
+      "records": 591
+    },
+    "CD012567": {
+      "domain": "DTA",
+      "included": 4,
+      "projection_sha256": "9201e54508a5c34a3b2b42b8c108c5b18855b66c86beff9940067de94762d900",
+      "records": 6735
+    },
+    "CD012669": {
+      "domain": "DTA",
+      "included": 24,
+      "projection_sha256": "e3bf51f301161c72ac2526c3eddd72fa997b7924eb29c1b9f81e269b239d1d88",
+      "records": 1260
+    },
+    "CD012768": {
+      "domain": "DTA",
+      "included": 22,
+      "projection_sha256": "35e747e8d61338f9f89f38b00217157604fc420c1f8870520ab89b13dbc447b1",
+      "records": 131
+    }
+  }
+}

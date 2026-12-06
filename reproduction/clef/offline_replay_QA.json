@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "input_scope": "original verified private R31 projections and locked exclusion set; no new raw-source retrieval or reconstruction of prior identity gate",
+  "projection_checks": 28,
+  "scientific_output_files": {
+    "admission.csv": true,
+    "dependence_sensitivity.csv": true,
+    "overlap.json": true,
+    "per_case.csv": true,
+    "primary_by_budget.csv": true,
+    "primary_leave_one_out.csv": true,
+    "primary_review_costs.csv": true,
+    "projection_digests.csv": true,
+    "source_registry.csv": true,
+    "summary.csv": true,
+    "trace_hashes.csv": true
+  },
+  "paired_rows": 336,
+  "raw_network_replay": "NOT_RUN"
+}
