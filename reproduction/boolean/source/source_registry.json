@@ -1,0 +1,62 @@
+[
+  {
+    "id": "workbook-1",
+    "source": "PV biodiversity map",
+    "doi": "10.1186/s13750-023-00318-x",
+    "filename": "13750_2023_318_MOESM2_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13750-023-00318-x/MediaObjects/13750_2023_318_MOESM2_ESM.xlsx",
+    "bytes": 9735332,
+    "sha256": "a0c918d1604c0a7e5de7a83d7e18c0802e1f80fabff873d6dd2a322dce324e3d",
+    "publisher_algorithm": null,
+    "publisher_checksum": null,
+    "license": "CC0 data waiver, unless credited otherwise; article CC BY 4.0"
+  },
+  {
+    "id": "workbook-2",
+    "source": "PV biodiversity map",
+    "doi": "10.1186/s13750-023-00318-x",
+    "filename": "13750_2023_318_MOESM4_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13750-023-00318-x/MediaObjects/13750_2023_318_MOESM4_ESM.xlsx",
+    "bytes": 328194,
+    "sha256": "218086ef262433070c3a4917d3acf6dcc1f582beb1c341bedc8350a52e4b0f3a",
+    "publisher_algorithm": null,
+    "publisher_checksum": null,
+    "license": "CC0 data waiver, unless credited otherwise; article CC BY 4.0"
+  },
+  {
+    "id": "workbook-3",
+    "source": "BDD mapping study",
+    "doi": "10.5281/zenodo.7934235",
+    "filename": "ALL_citations.xlsx",
+    "url": "https://zenodo.org/records/7934235/files/ALL_citations.xlsx?download=1",
+    "bytes": 232275,
+    "sha256": "6bffd1b57a709f077b1590d6b9a026d7a2501f1d269d70345560463c9f73f4e0",
+    "publisher_algorithm": "md5",
+    "publisher_checksum": "21a6aa2621b03eda71de4a7456157ff0",
+    "license": "CC BY 4.0 (Zenodo record; underlying third-party text not cleared)"
+  },
+  {
+    "id": "workbook-4",
+    "source": "BDD mapping study",
+    "doi": "10.5281/zenodo.7934235",
+    "filename": "Included_set_of_papers.xlsx",
+    "url": "https://zenodo.org/records/7934235/files/Included_set_of_papers.xlsx?download=1",
+    "bytes": 138685,
+    "sha256": "a8662f20d4e49f46563f34c8327c3cc82807597d8d18f789b829d323fa9c8885",
+    "publisher_algorithm": "md5",
+    "publisher_checksum": "37f3c67b04cea2c36222ef7366fb4385",
+    "license": "CC BY 4.0 (Zenodo record; underlying third-party text not cleared)"
+  },
+  {
+    "id": "workbook-5",
+    "source": "BDD mapping study",
+    "doi": "10.5281/zenodo.7934235",
+    "filename": "Snowballing_results.xlsx",
+    "url": "https://zenodo.org/records/7934235/files/Snowballing_results.xlsx?download=1",
+    "bytes": 21054,
+    "sha256": "2a9f7cf1683e777bcf4b3ca047b54a1c1e466db933e14a73b8aa6eef77f9568a",
+    "publisher_algorithm": "md5",
+    "publisher_checksum": "166dc82825f4a60da5d4310db4b86be9",
+    "license": "CC BY 4.0 (Zenodo record; underlying third-party text not cleared)"
+  }
+]

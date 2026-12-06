@@ -1,0 +1,3 @@
+# Frozen lineage and scope
+
+`code/read_source.py`, `code/reproduce.py`, `code/run_r6.py`, `code/run_bdd_transfer.py` are preserved from R6; `code/run_r7.py` is from R7/R7B; `code/run_r22.py` and `code/verify_r22.py` are from R22. `source/restore_sources.py` is preserved from R29. All were obtained from verified private R29 nested archives. Only the orchestration, source metadata curation, expected hashes and source-gate fixture are new. R6 and R7B result tables are regenerated from workbooks at run time; the private original archives are not required for execution. The publication-facing scientific claims remain those in the adopted R32 manuscript. No author/institution code licence is inferred.

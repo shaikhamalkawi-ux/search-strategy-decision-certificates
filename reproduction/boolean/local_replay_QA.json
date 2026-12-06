@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "source_mode": "exact existing workbooks",
+  "python": "3.13.5",
+  "source_files": 5,
+  "output_hash_checks": {
+    "r6": {
+      "bdd_transfer_paired.csv": true,
+      "bdd_transfer_query_library.csv": true,
+      "paired_target_tests.csv": true,
+      "query_library.csv": true
+    },
+    "r7b": {
+      "BDD_paired.csv": true,
+      "PV_paired.csv": true
+    },
+    "r22": {
+      "BDD_categories.csv": true,
+      "BDD_error_sensitivity.csv": true,
+      "BDD_frozen_pairs.jsonl.gz": true,
+      "BDD_per_case.csv": true,
+      "PV_categories.csv": true,
+      "PV_error_sensitivity.csv": true,
+      "PV_frozen_pairs.jsonl.gz": true,
+      "PV_per_case.csv": true,
+      "QA.json": true,
+      "contract_summary.csv": true,
+      "effect_summary.csv": true,
+      "error_summary.csv": true,
+      "independent_QA.json": true,
+      "source_replay/bdd_category_results.csv": true,
+      "source_replay/bdd_query_summary.csv": true,
+      "source_replay/bdd_reference_crosswalk.csv": true,
+      "source_replay/bdd_zero_witnesses.csv": true,
+      "source_replay/input_integrity.csv": true,
+      "source_replay/pv_category_results.csv": true,
+      "source_replay/pv_equal_recall_different_zeros.csv": true,
+      "source_replay/pv_example_decision_certificate.json": true,
+      "source_replay/pv_query_summary.csv": true,
+      "source_replay/pv_query_terms.csv": true,
+      "source_replay/pv_reference_crosswalk.csv": true,
+      "source_replay/pv_retained_source_categories.csv": true,
+      "source_replay/pv_retained_source_summary.csv": true,
+      "source_replay/pv_zero_witnesses.csv": true,
+      "source_replay/summary.json": true
+    }
+  },
+  "production": {
+    "status": "PASS",
+    "synthetic": {
+      "robust_states": 3333,
+      "robust_exact_checks": 13332,
+      "joint_completion_checks": 648,
+      "status": "PASS"
+    },
+    "domains": [
+      {
+        "domain": "PV",
+        "records": 8121,
+        "reference_members": 158,
+        "categories": 82,
+        "query_parity_checks": 106200,
+        "distinct_pairs": 1848,
+        "contract_rows": 47200,
+        "error_rows": 47200
+      },
+      {
+        "domain": "BDD",
+        "records": 584,
+        "reference_members": 147,
+        "categories": 6,
+        "query_parity_checks": 12150,
+        "distinct_pairs": 109,
+        "contract_rows": 5400,
+        "error_rows": 5400
+      }
+    ]
+  },
+  "independent": {
+    "status": "PASS",
+    "raw_label_occurrences": 675116,
+    "pair_ledgers": 1957,
+    "contract_first_stop_checks": 52600,
+    "error_first_stop_checks": 52600
+  },
+  "provenance": "Fresh local run from five original workbooks retrieved from private Google Drive; all exact source hashes verified; remote publisher acquisition not tested in this run.",
+  "preparation_note": "First run reproduced R6 and R7B, then failed at hard-coded acquisition-receipt filename in R22; orchestration renamed the reconstructed receipt, not scientific code. Fresh second run completed."
+}
