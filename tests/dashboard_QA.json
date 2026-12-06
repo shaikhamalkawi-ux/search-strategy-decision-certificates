@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "secure_context_packet_verified_by_original_python": false,
+  "insecure_context_error_tested": true,
+  "comparison_csv": true,
+  "history_csv": true,
+  "formula_like_csv_identifier_escaped": true,
+  "undo_and_replay": true,
+  "complete_example": true,
+  "coverage_progress": true,
+  "intervals_and_identity_filter": true,
+  "print_button_and_print_styles": true,
+  "mobile_horizontal_overflow": false,
+  "browser_page_errors": [],
+  "scope": "Actual Chromium with local DOM injection; secure-context export only if available; no live-host verification."
+}

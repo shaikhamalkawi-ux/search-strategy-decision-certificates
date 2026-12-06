@@ -1,12 +1,12 @@
 {
   ".gitignore": "9604974bf4a461e4a1b3f9ce51a5d99c855a1ad646529092d4ea13c33ac66a07",
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "README.md": "078369d9dcddd912b12e5ce587fa6a5977825d74707541d3bff06adf61518f70",
+  "README.md": "1a2863f3db6d6fbea1115723f822a43fc4332a3062e32312c2a4d42d5dd6b82a",
   "docs/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "docs/DEPLOYMENT.md": "45919fa30a7e1fd0ac9c4a08298510cba0199d75c86ef065e319e718bf9eb9d8",
+  "docs/DEPLOYMENT.md": "37c98e17d0a35ab514d8757183831d411cd0bcbb8fb648944a431bc5a0c38c9b",
   "docs/REPRODUCTION_SCOPE.md": "c8bfafdb19bda64ae5f28b82d0c7c9588e0afdc00a998a2a806ddb04cd65f7ee",
-  "docs/index.html": "74b0760d0453c28b833003bbd176565e385191cf3637bff12aae430d7b5e6a7c",
-  "index.html": "74b0760d0453c28b833003bbd176565e385191cf3637bff12aae430d7b5e6a7c",
+  "docs/index.html": "ba3b422adb031d1abf571026da640c11ee6d7fc7f8b9701b08a0f508450fe67c",
+  "index.html": "ba3b422adb031d1abf571026da640c11ee6d7fc7f8b9701b08a0f508450fe67c",
   "reproduction/primary/FILE_INVENTORY.csv": "f49500861fd02fc09b82a03e4b04c050bb2d86454df4d9e44a84ce8ebdd68f24",
   "reproduction/primary/README.md": "7f5614fef1997bb76898cf3a5eeb5c90bd39e44f14eb642454166d9886816f00",
   "reproduction/primary/SHA256SUMS.json": "12b0d48c7cee9c78c7e6099516e91895cd9e48b2bb59196ee50e6d96663a6d51",
@@ -58,9 +58,12 @@
   "reproduction/primary/verify_kit.py": "672b1b9d2214bc1846ac891b1630262eaa525b8f5c4ef42ef601d8039e27433c",
   "tests/browser_QA.json": "ad38ec8d47bb315229beee2df3ec7eae8c07ac4136a3baba005c6cabd0bf24ce",
   "tests/core_QA.json": "5689c54d3d733e3fbc380ea7ccda3aee2724424c66ad143dddabde5cc8bb7c26",
+  "tests/dashboard_QA.json": "d1038a0bb31a77b6222567b1d9aeebceaec5278e3df686b1e92a9a94d33ac2d5",
   "tests/primary_staging_QA.json": "d74b3bbdf3ba61eac4b1d77c872b447628b4e25088d41c3e67db759d5a8ecd66",
   "tests/test_browser_core.py": "fe2124bc9851a750ee2691aa5124213738efed3a8f2e356dd6e07d4f5aea9371",
   "tests/test_browser_ui.py": "860ad09929f418cafc0dd641e156e8a1ebc7261c54b8ac2b2f0366e806716593",
+  "tests/test_dashboard.py": "776af1d329b0513fd5b320f0b4800064d7f0b695dfbc94d86cc09afa93d40535",
+  "web/build_html.py": "2d79f40ac87a830da4fa512eb098747db0737c1a434d8e61505a681763126659",
   "web/core.js": "107723a141f1abea2476c62c045d5c2934be5572ff2837a98cd6b9d8c3bcb325",
-  "web/ui.html": "e944c62435a8bab76da9e579c402ee5f707cc6ef0774197673d4228d8e1ec5af"
+  "web/ui.html": "7cedc0cf6c6987fb56bfbb6d7eb8d16274ce9e10d2195f21cf3c32f35e557ac8"
 }

@@ -11,3 +11,6 @@ The synthetic walkthrough is: Load and start example; use synthetic judgment twi
 Official Pages instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
 The README links to the application and repository. The manuscript must distinguish published code and verified deployment from independent live-browser testing. Keep all private data and uncleared projections out of the repository. A permanent DOI and licence remain pending.
+
+## Interface 1.1
+The presentation and derived reports have been enhanced without changing `web/core.js` or the independent Python certificate verifier. `python web/build_html.py` creates both identical standalone HTML files. The frozen primary replay remains distinct from the browser application. Local browser checks and deployment checks are reported separately.
