@@ -1,0 +1,44 @@
+# Search Strategy Decision Certificates
+
+Research companion to **Certifying search-strategy revisions under incomplete screening**.
+
+**Research software and reproducibility candidate (R32 scientific baseline).** This repository provides the browser demonstration and the compact primary replay workflow. It is not a claim of journal acceptance, a permanent DOI deposit, or complete reproduction of every analysis in the manuscript.
+
+**Repository:** https://github.com/shaikhamalkawi-ux/search-strategy-decision-certificates
+
+**Browser application:** `index.html` is the main interface. The intended GitHub Pages address is https://shaikhamalkawi-ux.github.io/search-strategy-decision-certificates/ (deployment verification pending). Python is retained for scientific reproduction and independent verification; it is not required by the browser user.
+
+## Interactive application
+
+Open `index.html` in a modern browser or serve this directory with `python -m http.server 8000` (then open `http://localhost:8000`). No server-side computations or credentials are required. The site is static and can be served from the root of a GitHub Pages project site. For the easiest example, click **Load and start example**, then **Use synthetic judgment** twice. The incumbent has four adjudicated records; after E=1 and F=1 the chosen list is `expanded`, the certified regret is zero and G remains unknown. Labels are invented for teaching, not empirical data.
+
+Use **Edit example inputs** to enter your own fixed, deduplicated, equal-length lists (2–8, up to 2,000 IDs per list), fully adjudicated incumbent, count-regret tolerance and optional incumbent-positive identity constraint. Plan/record identifiers are restricted to printable ASCII; commas, colons and equals signs are delimiters in the form. The eligibility criterion and list membership must be frozen. Every unknown record can be disclosed only when suggested. The selected plan is never worse than the incumbent under the finite binary completion model; the heuristic target is not itself a certified choice. Export the input or packet before resetting. The decision-packet digest uses Web Crypto, which requires HTTPS or another secure context. The Python verifier is independent of the browser implementation.
+
+The browser supports portfolio count and optional identity retention. The complete original Python tool additionally supports pairwise Boolean and category contracts, error sensitivity where specified, and hash-linked resumable sessions. The browser is a teaching and practical decision interface, not a search engine or a human usability evaluation. It does not prove recall, literature gaps, global coverage, future adaptive ranking performance or screening-time savings.
+
+## Code and primary reproduction
+
+- `web/core.js`: JavaScript port of the frozen exact finite-list certificate and the two target policies; `web/ui.html` is the source template for the single-file `index.html`.
+- `reproduction/primary/`: byte-identical R30 compact primary replay candidate, including the original R26 decision tool and synthetic examples. It does not bundle raw article text, raw source workbooks, private projections, or private archive payloads. Its original internal manifest is retained unchanged.
+- `tests/`: synthetic arithmetic, recommendation, digest, independent enumeration and local UI checks. Use Python 3.13 and Node.js to match the tested floating-point summation environment. These are software checks only.
+- `docs/`: publication coverage, source rights, and planned deployment information.
+
+Quick verification (run from the repository root):
+
+```sh
+python tests/test_browser_core.py
+python reproduction/primary/verify_kit.py
+cd reproduction/primary/decision_tool
+python tool/verify_session.py examples/portfolio_session_completed.json
+python tool/verify_packet.py examples/template_certificate.json
+```
+
+For a packet downloaded from the web tool, use `python tool/verify_packet.py /path/to/search_certificate_packet.json`. A valid digest and exact conditional arithmetic do not authenticate the source or human judgments. For full instructions for the original primary source-only workflow, use [its README](reproduction/primary/README.md). It verifies exact publisher members, reconstructs original input containers and checks the 246 frozen primary case rows. Remote retrieval availability is a separate condition; a different release must not be substituted. The raw empirical replay was **not** re-executed in this staging task.
+
+## Coverage and data rights
+
+The compact workflow covers the primary SYNERGY-family comparison, not every secondary result and not the full CLEF reproduction. See [reproduction coverage](docs/REPRODUCTION_SCOPE.md) and [source rights](reproduction/primary/source_kit/SOURCE_RIGHTS.md). All protected material remains in the private scientific archive. Public-source locators, hashes, synthetic examples and reviewed derived outputs can support reproducibility without redistributing source article text. No public redistribution of third-party full texts, abstracts, private projections, or uncleared record-level material is authorized by this package. Do not claim complete reproduction until every reported analysis is covered by a clean, tested source-reconstruction route or an explicitly justified and permitted access condition.
+
+## License and citation
+
+The repository contents are publicly readable. An OSI-approved code licence (MIT proposed) remains subject to explicit rights-holder approval; no licence grant is implied by public access. A version-specific archival DOI and the final citation are pending. Respect the upstream data terms and obtain original source files from the recorded providers.
