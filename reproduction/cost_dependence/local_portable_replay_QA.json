@@ -1,0 +1,84 @@
+{
+  "acquisition": {
+    "mode": "local frozen wrappers and verified historical ID list",
+    "publisher_member_retrieval": false
+  },
+  "admission_parity": 15,
+  "historical_label_ids": 166085,
+  "plan_parity": 45,
+  "r23_independent_QA": {
+    "cost_scalar_checks": 2835,
+    "direct_states": 26054,
+    "paths": 315,
+    "status": "PASS"
+  },
+  "r23_output_hash_checks": {
+    "QA.json": true,
+    "independent_QA.json": true,
+    "new_traces.json": true,
+    "per_case.csv": true,
+    "record_cost_metadata.csv": true,
+    "summary.csv": true
+  },
+  "r24_QA_note": "Legacy archive_manifest_members removed because the private R23 archive is not extracted in this portable workflow. All remaining QA fields match.",
+  "r24_QA_scientific_fields_match": true,
+  "r24_independent_QA": {
+    "aggregate_fields": 13230,
+    "aggregate_rows": 882,
+    "cost_rows": 945,
+    "deletion_ranges": 12,
+    "graphs": 3,
+    "overlap_fields": 420,
+    "review_metadata_checks": 45,
+    "status": "PASS",
+    "trace_cost_fields": 3780,
+    "trace_labels": 25739
+  },
+  "r24_output_hash_checks": {
+    "admitted_ids.json.gz": true,
+    "block_deletion.csv": true,
+    "deletion_all_subsets.csv": true,
+    "deletion_summary.csv": true,
+    "expected_comparator_by_domain.csv": true,
+    "independent_QA.json": true,
+    "median_splits.json": true,
+    "overlap_graphs.json": true,
+    "pairwise_overlap.csv": true,
+    "review_costs.csv": true,
+    "review_metadata.csv": true,
+    "subgroups.csv": true
+  },
+  "r24_scientific_QA": {
+    "admission_fields": 90,
+    "cost_keys": 945,
+    "deletion_subsets": 575,
+    "locked_primary": {
+      "additional_saving": 0.34971456937205264,
+      "avoided": 1409,
+      "cases": 45,
+      "incumbent": 8268,
+      "losses": 1,
+      "mean_review_additional_saving": 0.2655296887680498,
+      "mean_review_total_saving": 0.07302525261922155,
+      "median_review_additional_saving": 0.32006180175897314,
+      "policy_added": 2620,
+      "positive_reference_reviews": 14,
+      "reference_added": 4029,
+      "reviews": 15,
+      "ties": 1,
+      "total_saving": 0.11458079206310483,
+      "wins": 13
+    },
+    "pairwise_overlap_rows": 105,
+    "plan_label_occurrences": 33072,
+    "publication_identity": 15,
+    "review_rows": 135,
+    "source_archives": 15,
+    "status": "PASS",
+    "subgroup_rows": 126
+  },
+  "scope": "Exact frozen admitted external panel, reconstructed rankings and six inherited count/tau=3 trajectories; original R23 algorithms/verification and R24 scientific operations; no new cohort admission, independence claim or time measurement.",
+  "source_archives": 15,
+  "status": "PASS",
+  "trace_parity": 270
+}

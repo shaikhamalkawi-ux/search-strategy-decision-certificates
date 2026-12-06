@@ -1,0 +1,17 @@
+{
+  "commit": "03c32ebda187157ff363ed2f325871010b877384",
+  "contract_first_stop_checks": 52600,
+  "error_first_stop_checks": 52600,
+  "job_id": 146181105691,
+  "output_hash_checks": {
+    "R22": 28,
+    "R6": 4,
+    "R7B": 2
+  },
+  "run_id": 47680793158,
+  "scope": "Fresh publisher download and unchanged frozen code; verified actual GitHub job completion and logs. No independent human coding or new empirical claim.",
+  "source_files": 5,
+  "status": "PASS",
+  "synthetic_joint_completion_checks": 648,
+  "synthetic_robust_exact_checks": 13332
+}

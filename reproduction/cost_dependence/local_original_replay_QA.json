@@ -1,0 +1,63 @@
+{
+  "R23_QA": {
+    "cases": 45,
+    "checks": 58811,
+    "paths": 315,
+    "source_archives": 15,
+    "status": "PASS",
+    "unique_review_record_pairs": 8512
+  },
+  "R23_independent_QA": {
+    "cost_scalar_checks": 2835,
+    "direct_states": 26054,
+    "paths": 315,
+    "status": "PASS"
+  },
+  "R23_outputs_identical": 6,
+  "R24_QA": {
+    "admission_fields": 90,
+    "archive_manifest_members": 44,
+    "cost_keys": 945,
+    "deletion_subsets": 575,
+    "locked_primary": {
+      "additional_saving": 0.34971456937205264,
+      "avoided": 1409,
+      "cases": 45,
+      "incumbent": 8268,
+      "losses": 1,
+      "mean_review_additional_saving": 0.2655296887680498,
+      "mean_review_total_saving": 0.07302525261922155,
+      "median_review_additional_saving": 0.32006180175897314,
+      "policy_added": 2620,
+      "positive_reference_reviews": 14,
+      "reference_added": 4029,
+      "reviews": 15,
+      "ties": 1,
+      "total_saving": 0.11458079206310483,
+      "wins": 13
+    },
+    "pairwise_overlap_rows": 105,
+    "plan_label_occurrences": 33072,
+    "publication_identity": 15,
+    "review_rows": 135,
+    "source_archives": 15,
+    "status": "PASS",
+    "subgroup_rows": 126
+  },
+  "R24_independent_QA": {
+    "aggregate_fields": 13230,
+    "aggregate_rows": 882,
+    "cost_rows": 945,
+    "deletion_ranges": 12,
+    "graphs": 3,
+    "overlap_fields": 420,
+    "review_metadata_checks": 45,
+    "status": "PASS",
+    "trace_cost_fields": 3780,
+    "trace_labels": 25739
+  },
+  "R24_outputs_identical": 13,
+  "scope": "Fresh local original frozen R23 and R24 scripts with 15 checksum-verified original raw wrappers recovered from Drive; R23 inherits locked R19 plans/traces, R24 extracts exact locked R23 archive. Not a fresh publisher download.",
+  "source_archives": 15,
+  "status": "PASS"
+}

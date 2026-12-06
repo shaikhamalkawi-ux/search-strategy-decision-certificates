@@ -1,0 +1,191 @@
+{
+  "admission_digest": "9fc5f79ca9ba6bd6b84634dca6afdd0807fece5c066dd93cddc42ba2eda02f92",
+  "admission_keys": [
+    "review_id",
+    "title",
+    "doi",
+    "N",
+    "P",
+    "nonempty_abstract",
+    "joined",
+    "empty_text",
+    "old_id_removed_nonempty"
+  ],
+  "frozen_original_manifest_entries": {
+    "R23": 44,
+    "R24": 25
+  },
+  "frozen_plans": 45,
+  "frozen_traces": 270,
+  "lineage": {
+    "r23_run.py": {
+      "change": "none",
+      "distributed_sha256": "10b82afe7015e48a43069572083e5a15c8b33f5af8110f58da24e074af71dcaf",
+      "original_sha256": "10b82afe7015e48a43069572083e5a15c8b33f5af8110f58da24e074af71dcaf"
+    },
+    "r23_verify.py": {
+      "change": "none",
+      "distributed_sha256": "6ef02ae5a38de05a4daee0f88a83db1bc0c4035fa7801572725db95a15eff368",
+      "original_sha256": "6ef02ae5a38de05a4daee0f88a83db1bc0c4035fa7801572725db95a15eff368"
+    },
+    "r24_run.py": {
+      "change": "workspace bootstrap and legacy archive manifest-count metadata only",
+      "distributed_sha256": "7044d01cf6c4638885b5739be571efa6938ce972505c2a0ddb1d2b108de37572",
+      "original_sha256": "2c1bdb83f895f49571995b008960fbcd730574a2de12c700872714482c9ea50f"
+    },
+    "r24_verify.py": {
+      "change": "none",
+      "distributed_sha256": "8ecfa64c064b0fd460cee69c79a81835e6ce43ea3a4f02d00a063dcc45475734",
+      "original_sha256": "8ecfa64c064b0fd460cee69c79a81835e6ce43ea3a4f02d00a063dcc45475734"
+    }
+  },
+  "old_id_count": 166085,
+  "old_id_sha256": "c8a40295da1e18f5c81c781dcedb97682ed36114de83b8dc0b97793f15058bc1",
+  "original_archive_sha256": {
+    "R23": "a658a8b98fb307c1db275c9da67f2c2139a516e831add3adf8200632bdfb5d5b",
+    "R24": "7dd46dcd2ff03fad772381c1da70b5507dc830c69e82cf62a548aa3e4421e28a"
+  },
+  "plan_digest": "09ff197aff55f35fff6f4b22d2fc7d030fed27db9d45271f2d0b50cba6ae7b27",
+  "r23_results": {
+    "QA.json": "68d2de6233f97e20c75058fd33580fd5727fea5786c7dda40369efc877127e9a",
+    "independent_QA.json": "419ed0177b0ddf39cf088c8696197d7242d885269e4f0b776a951f9324114888",
+    "new_traces.json": "391262a713bc285e83d004dfa4e1ac02ac10575c1368e7ef048e5c500d77bbd8",
+    "per_case.csv": "5c31487b085dd7a4fb2c0ad99f07cd78fc1cec7805c358b61fd9567860969155",
+    "record_cost_metadata.csv": "2427620a0cd211842390fb5b27e898ec6352d0add4d394e8a631217406318399",
+    "summary.csv": "902915137f4e6dc8b1adae1fd3ec4192db97bbce28f1bfc53db072b02014bae5"
+  },
+  "r24_results": {
+    "QA.json": "41efe49fe975405f4d24b20368ee117420842e5f3f9e04b813685965098295f0",
+    "admitted_ids.json.gz": "2449ab59dc3791510f64603d6297854face54512e9f6d0a7d336222a80c37e07",
+    "block_deletion.csv": "881ac5c537e191afc2c5bafdf7fc1a453d90d85a9d80343be3506dfcb5ebab10",
+    "deletion_all_subsets.csv": "9fa06dfc1494288012ca792fb9d0d8d39d108f54fd37676d125f2a57544f4410",
+    "deletion_summary.csv": "952ce0510fc422f70042e44b948119c9feeaa1e09b52cc0855d73c50e8129fdc",
+    "expected_comparator_by_domain.csv": "e17bcc0339f5708ff37e4f5a06870772a3909e2e971a9d9624aa0b0b70705a49",
+    "independent_QA.json": "cdac5c99143a1653569d478ef529c58efa2e7022f428aee1f2212f94726eb4eb",
+    "median_splits.json": "5eef123647df7a813fc831399e553dbc1578c96a2f9e083e3a1e1651f6b8f455",
+    "overlap_graphs.json": "65ed6a3f16958f2d6e0527e4c838a2373cbfa720d0cf00e2d136096475c7d59e",
+    "pairwise_overlap.csv": "a33fd480ebe9e6e2e13a194c39dafa56b75761694e52ac674b8fe9a205e7e046",
+    "review_costs.csv": "f3cefdaa942c74ca25445b63bd9c1d3776f1444d6d320edebd01f34a72427a38",
+    "review_metadata.csv": "742d96f8ff5f8e0bd0fdb44fe4cc9de15eaddda8e31d7074217ee2c9f82fef46",
+    "subgroups.csv": "a63813c17d1baf030cdbe7cd612bf395df2b42ae2a0c548ba78fb173b71e3298"
+  },
+  "r24_scientific_QA": {
+    "admission_fields": 90,
+    "cost_keys": 945,
+    "deletion_subsets": 575,
+    "locked_primary": {
+      "additional_saving": 0.34971456937205264,
+      "avoided": 1409,
+      "cases": 45,
+      "incumbent": 8268,
+      "losses": 1,
+      "mean_review_additional_saving": 0.2655296887680498,
+      "mean_review_total_saving": 0.07302525261922155,
+      "median_review_additional_saving": 0.32006180175897314,
+      "policy_added": 2620,
+      "positive_reference_reviews": 14,
+      "reference_added": 4029,
+      "reviews": 15,
+      "ties": 1,
+      "total_saving": 0.11458079206310483,
+      "wins": 13
+    },
+    "pairwise_overlap_rows": 105,
+    "plan_label_occurrences": 33072,
+    "publication_identity": 15,
+    "review_rows": 135,
+    "source_archives": 15,
+    "status": "PASS",
+    "subgroup_rows": 126
+  },
+  "scope": "Frozen admitted R19 external panel; count objective, tau=3, all six inherited paths and expected comparator; no new admissions or prospective evidence.",
+  "source_wrappers": [
+    {
+      "bytes": 5073547,
+      "name": "Ali_2024_original_verified.zip",
+      "sha256": "26d08e02d18bce53ec84a68713b16a8a73c6998cf723ab8ef5218523cd8ef228"
+    },
+    {
+      "bytes": 5299467,
+      "name": "Aouad_2024_original_verified.zip",
+      "sha256": "312f389133a99ac0d2f82c8a67fd8ae9158b6aa3798b0e4d09e3b7c96bd2ea9e"
+    },
+    {
+      "bytes": 5517771,
+      "name": "Boersma-van_Dam_2024_original_verified.zip",
+      "sha256": "0ebb5f4976de8ee5ee4a7b42f7ed025ea43b77129b0d964185280ce9cec9db14"
+    },
+    {
+      "bytes": 1110715,
+      "name": "Brons_2024_original_verified.zip",
+      "sha256": "2ac3acee79302417a69868016c06e2337fadaf9f432dc9affca49e4112adc961"
+    },
+    {
+      "bytes": 5500408,
+      "name": "Cozim-Melges_2024_original_verified.zip",
+      "sha256": "620618da21ad77061f4ce14ac548285b5bbd02bed0baa2809f1ae59b00dfd0cf"
+    },
+    {
+      "bytes": 5205485,
+      "name": "Harms_2024_original_verified.zip",
+      "sha256": "9e70f72e716678bb1b1736fe1dc43236be8beef05a3acff180149ee9d3e83465"
+    },
+    {
+      "bytes": 2668334,
+      "name": "Maciel_2024_original_verified.zip",
+      "sha256": "c0b3116c2803bd3478db07dd5a86e0830dfbb3aa1b266384ecdb3bc70b8119c7"
+    },
+    {
+      "bytes": 3313607,
+      "name": "Mejean_2024_original_verified.zip",
+      "sha256": "34d99855631af4b290b721f89712865694b6a67e8ccac5433b8cc6a0f5eea16a"
+    },
+    {
+      "bytes": 49230504,
+      "name": "Monschau_2025_original_verified.zip",
+      "sha256": "92ae1f3debc02730668babd3fb6d7f1a79a0ca5743d8fc7da469051779714b7c"
+    },
+    {
+      "bytes": 23970291,
+      "name": "Moseng_2024_original_verified.zip",
+      "sha256": "e0a3452b12013ac0c9e88ab0c5a47f9689378896e843cda120e5f94f0b988932"
+    },
+    {
+      "bytes": 3256987,
+      "name": "Sanchez-Gomez_2024_original_verified.zip",
+      "sha256": "6c623b7d6c104a973ec5066bc7e4c06ea1d44639a83793f5b0da70265071de20"
+    },
+    {
+      "bytes": 9393100,
+      "name": "Taschner_2024_original_verified.zip",
+      "sha256": "c0a73207192379f0d1fd5acdb3d69867d0dcd941ffa1ed9e55455182ef1bd734"
+    },
+    {
+      "bytes": 2583602,
+      "name": "Wijnen_2024_original_verified.zip",
+      "sha256": "cf1faa7c4d7c7514398726caca734ab6f23ef321f24075c65557f8a8c4789987"
+    },
+    {
+      "bytes": 28416055,
+      "name": "van_Ballegooijen_2024_original_verified.zip",
+      "sha256": "3d8f991dba09512e1b72d779c636407ac4ba1fa44f7de625a5137c12676c352e"
+    },
+    {
+      "bytes": 51890846,
+      "name": "van_de_Schoot_2025_original_verified.zip",
+      "sha256": "c80e9229c86c07463651ede6cfc603aff5e5afde5e3a75cafaa478e4e0164655"
+    }
+  ],
+  "trace_digest": "8ed7c980e9f6e5e750d2b38bda56898748431b5139f2f4ca3ba94bacfe5c383b",
+  "trace_keys": [
+    "review_id",
+    "budget_fraction",
+    "objective",
+    "tolerance",
+    "policy",
+    "trace",
+    "selected",
+    "certified_regret",
+    "screened"
+  ]
+}
