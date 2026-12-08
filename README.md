@@ -60,3 +60,7 @@ The [fresh publisher-source conformance replay](https://github.com/shaikhamalkaw
 ## Editorial figure map
 
 For the five-figure EP7 editorial layout, see [the updated figure-to-evidence map](docs/FIGURE_MAP_EP7.md). The EP4 coverage inventory remains a historical record of the original presentation. No computational workflow or result changed.
+
+### Practical researcher workflow (application update)
+
+The separate [researcher guide and two browser tools](docs/practical/index.html) support (1) a two-list strict-count comparison, including unequal-sized lists, and (2) the existing multi-list safeguarded regret comparison with equal-length lists. The intended GitHub Pages route is `/practical/` beneath the existing site; live HTTPS deployment must be verified separately. The two CSV examples contain invented records only. The update preserves the scientific decision engines and original reproduction files; the pair packet serializer now matches the original ASCII-escaped canonical JSON convention for Unicode inputs. Synthetic software checks passed 4,107 packet comparisons against the original Python issuer/verifier and 14 local browser interaction checks (one digest export used a test-only bridge). These are not prospective usability or human-time-savings results. Existing rights, licensing and archival DOI conditions remain unchanged. The application does not retrieve records, establish eligibility or authorize stopping a review.
