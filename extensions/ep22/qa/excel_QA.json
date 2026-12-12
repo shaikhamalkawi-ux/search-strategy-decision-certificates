@@ -1,0 +1,28 @@
+{
+  "checks": [
+    "blank xlsx download exact bytes",
+    "gain xlsx download exact bytes",
+    "gain workbook roundtrip + independent decision packet",
+    "keep xlsx download exact bytes",
+    "keep workbook roundtrip + independent decision packet",
+    "hold xlsx download exact bytes",
+    "hold workbook roundtrip + independent decision packet",
+    "blocked xlsx download exact bytes",
+    "blocked missing incumbent judgment blocks",
+    "edited workbook preserves text leading zeros; no simulated judgments",
+    "shared string representation parsed without label changes",
+    "inline string representation parsed without label changes",
+    "formula cell blocked, old decision cleared",
+    "changed header blocked",
+    "numeric ID rejected rather than guessing identity",
+    "invalid label blocked",
+    "corrupt archive blocked",
+    "empty template cannot issue a decision",
+    "mobile no overflow",
+    "no uncaught page errors or external requests"
+  ],
+  "passed": 20,
+  "page_errors": [],
+  "external_requests": [],
+  "scope": "local Chromium, exact .xlsx layout, not general Excel or human usability validation"
+}

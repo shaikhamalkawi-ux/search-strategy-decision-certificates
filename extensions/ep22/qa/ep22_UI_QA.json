@@ -1,0 +1,24 @@
+{
+  "direct_file_navigation": "BLOCKED_BY_ENVIRONMENT: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/EP22_English_Workspace/public/index.html",
+  "native_browser_packet": "NOT_VERIFIED: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://ep22-local.invalid/",
+  "offline_fallback_packet": "PASS",
+  "checks": [
+    "English-only HTML, no external scripts",
+    "five valid English-only workbook ZIPs",
+    "standalone markup loaded in offline Chromium",
+    "one-click synthetic lesson",
+    "separate tolerance diagnostic does not change strict contract",
+    "separate R35 export",
+    "two teaching judgments update both exact contracts",
+    "undo refreshes both diagnostics",
+    "offline multi-list HTML download exact bytes",
+    "exported input independently issued and verified",
+    "offline browser SHA256 fallback packet independently verified",
+    "mobile viewport no horizontal overflow",
+    "zero uncaught errors and zero HTTP requests in offline workflow"
+  ],
+  "passed": 13,
+  "page_errors": [],
+  "outgoing_http_requests": [],
+  "scope": "local automated Chromium, no human usability study; not live deployment or desktop Excel"
+}
