@@ -1,0 +1,277 @@
+{
+  "baseline": "R32/EP6",
+  "sources_sha256": {
+    "127_Keywords_R18_TargetFocusedAudit_Package.zip:results/summary.csv": "8e7a4f75020bc0dc586f4a13d1c7918ad604b0fb6a996f7117a32429926b96e5",
+    "127_Keywords_R20_ExternalValidationClosure.zip:results/summary_replay.csv": "0c691b356b3c13ce80f98a630b7537d703c5aeab4e2d8aa98fc1de952841c59a",
+    "127_Keywords_R22_CategoryPreservingBoolean_Complete.zip:results/contract_summary.csv": "2570b6a2adf49f3c21b918025c4177d836d932f22b367d08c7eb5017dc1d4f51",
+    "127_Keywords_R22_CategoryPreservingBoolean_Complete.zip:results/effect_summary.csv": "f55157850ce11232cc4b7bc27311e04801db275c924a87ded1e35d2a768cf31a",
+    "tables/primary.tex": "5f84813ed8be3661cd643e18c6fccd781c45fbe47e5f57beeb8c60816e501cff",
+    "tables/count_tolerances.tex": "2fa27ac4d26303515a835d324b94fd3a27623eb5dc9aeb43ace09c2e42b6f394",
+    "tables/external_reviews.tex": "1fcd1b167c6a6a32f6961828a50571c2f6d473a59c6b9e2c54a8c80273f84ab6",
+    "tables/clef_dependence.tex": "86fd11c9ec9d34951790ecc30f4cbdba11c516b826842752c0644332b271dd3e",
+    "tables/boolean_contracts.tex": "9f61a115f224fabf555a957b855c4fc0507b9e8210e0691cc0ab16cbe9899f8b",
+    "article_body.tex": "bb2852de927c3b663c279817baf1e4e93833828e93299f2c45f2223d19496875"
+  },
+  "primary": [
+    {
+      "cohort": "Development",
+      "cases": 78,
+      "incumbent": 27120,
+      "Full union": 17658,
+      "Greedy": 16189,
+      "Target-effort": 13124,
+      "Target-winner": 9835,
+      "Hindsight (offline)": 7112
+    },
+    {
+      "cohort": "External",
+      "cases": 45,
+      "incumbent": 8268,
+      "Full union": 4779,
+      "Greedy": 4029,
+      "Target-effort": 2846,
+      "Target-winner": 2620
+    }
+  ],
+  "reviews": [
+    {
+      "review": "Ali 2024",
+      "greedy": 118,
+      "winner": 95,
+      "saved": 23
+    },
+    {
+      "review": "Aouad 2024",
+      "greedy": 38,
+      "winner": 17,
+      "saved": 21
+    },
+    {
+      "review": "Boersma-van Dam 2024",
+      "greedy": 104,
+      "winner": 64,
+      "saved": 40
+    },
+    {
+      "review": "Brons 2024",
+      "greedy": 2,
+      "winner": 3,
+      "saved": -1
+    },
+    {
+      "review": "Cozim-Melges 2024",
+      "greedy": 140,
+      "winner": 109,
+      "saved": 31
+    },
+    {
+      "review": "Harms 2024",
+      "greedy": 140,
+      "winner": 100,
+      "saved": 40
+    },
+    {
+      "review": "Maciel 2024",
+      "greedy": 16,
+      "winner": 14,
+      "saved": 2
+    },
+    {
+      "review": "Mejean 2024",
+      "greedy": 89,
+      "winner": 79,
+      "saved": 10
+    },
+    {
+      "review": "Monschau 2025",
+      "greedy": 1400,
+      "winner": 903,
+      "saved": 497
+    },
+    {
+      "review": "Moseng 2024",
+      "greedy": 342,
+      "winner": 196,
+      "saved": 146
+    },
+    {
+      "review": "Sanchez-Gomez 2024",
+      "greedy": 25,
+      "winner": 10,
+      "saved": 15
+    },
+    {
+      "review": "Taschner 2024",
+      "greedy": 171,
+      "winner": 136,
+      "saved": 35
+    },
+    {
+      "review": "Wijnen 2024",
+      "greedy": 0,
+      "winner": 0,
+      "saved": 0
+    },
+    {
+      "review": "van Ballegooijen 2024",
+      "greedy": 601,
+      "winner": 388,
+      "saved": 213
+    },
+    {
+      "review": "van de Schoot 2025",
+      "greedy": 843,
+      "winner": 506,
+      "saved": 337
+    }
+  ],
+  "clef": [
+    {
+      "scope": "All topics",
+      "topics": 28,
+      "greedy": 5454,
+      "winner": 2625,
+      "total_greedy": 16879,
+      "total_winner": 14050,
+      "added_saving": 51.87,
+      "total_saving": 16.76
+    },
+    {
+      "scope": "Largest component",
+      "topics": 24,
+      "greedy": 5445,
+      "winner": 2613,
+      "total_greedy": 16757,
+      "total_winner": 13925,
+      "added_saving": 52.01,
+      "total_saving": 16.9
+    },
+    {
+      "scope": "Omit largest component",
+      "topics": 4,
+      "greedy": 9,
+      "winner": 12,
+      "total_greedy": 122,
+      "total_winner": 125,
+      "added_saving": -33.33,
+      "total_saving": -2.46
+    }
+  ],
+  "half": [
+    {
+      "cohort": "Development",
+      "denominator": 55,
+      "tolerance": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "Greedy": [
+        1,
+        4,
+        8,
+        14
+      ],
+      "Target-effort": [
+        5,
+        10,
+        15,
+        21
+      ],
+      "Target-winner": [
+        10,
+        16,
+        26,
+        31
+      ],
+      "Witness exists (offline)": [
+        48,
+        50,
+        54,
+        54
+      ]
+    },
+    {
+      "cohort": "External",
+      "denominator": 29,
+      "tolerance": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "Greedy": [
+        3,
+        4,
+        10,
+        12
+      ],
+      "Target-effort": [
+        8,
+        10,
+        12,
+        15
+      ],
+      "Target-winner": [
+        9,
+        11,
+        14,
+        18
+      ]
+    }
+  ],
+  "category": [
+    {
+      "domain": "PV",
+      "revision": "source_terms",
+      "cases": 5900,
+      "C": 498,
+      "CA": 21,
+      "category_loss": 477,
+      "CA_identity_loss": 19
+    },
+    {
+      "domain": "PV",
+      "revision": "matched_expansion",
+      "cases": 5900,
+      "C": 1859,
+      "CA": 1020,
+      "category_loss": 839,
+      "CA_identity_loss": 203
+    },
+    {
+      "domain": "BDD",
+      "revision": "source_terms",
+      "cases": 675,
+      "C": 0,
+      "CA": 0,
+      "category_loss": 0,
+      "CA_identity_loss": 0
+    },
+    {
+      "domain": "BDD",
+      "revision": "matched_expansion",
+      "cases": 675,
+      "C": 13,
+      "CA": 11,
+      "category_loss": 2,
+      "CA_identity_loss": 0
+    }
+  ],
+  "example": {
+    "scope": "Retrospectively selected PV example; seed 12701, fold 3, 50% cap (EP6 Section 4.7)",
+    "matches": [
+      418,
+      234
+    ],
+    "included": [
+      11,
+      14
+    ],
+    "physiology": [
+      1,
+      0
+    ]
+  }
+}

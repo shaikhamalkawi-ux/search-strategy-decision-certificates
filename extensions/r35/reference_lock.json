@@ -1,0 +1,9 @@
+{
+  "source_archive_sha256": "bfaecd013b34cbeab452d9d13c002a9fb0f89c7099f2f56c66374354758f82ed",
+  "expected_outputs": {
+    "per_portfolio.csv": "fc8560ff6b14b0db41d259bce143d1bc7141d1635c35981eb939b96bb1d8c518",
+    "summary.csv": "0c63a86deba0cfb927ac6564c1bec3429405f0ade71024f5d55f65061aa6ee17",
+    "components.json": "86f42153d6b023b811a70403eeabb7ffb17ed15e4632ebb5a3a9a0a175ddc9f8"
+  },
+  "math_QA_sha256": "7ea7c943423c34e094c8a51ed6c8b4415c25e46cb20f5a11620aa8b285eac186"
+}

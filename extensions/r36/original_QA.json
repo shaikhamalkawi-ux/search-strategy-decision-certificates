@@ -1,0 +1,27 @@
+{
+  "input_manifest_counts": {
+    "kit": 16,
+    "original": 43,
+    "sensitivity": 11,
+    "R35": 13,
+    "R32": 18
+  },
+  "input_sha256": {
+    "kit": "5fd9d60dd8245eaefc4a23101997f5465200cb7cb883d8fe2e268226e49d9f0f",
+    "original": "a429620bcd9cbcc3da6d6154123c54b1ee79b9c86af05f0d2506b058b7c67fcc",
+    "sensitivity": "e0545ce84b30685926abd82061806c45b0090101f9d062234111c5c88427ff84"
+  },
+  "duplicate_encoding_rows_equal": 252,
+  "source_rows": {
+    "original": 504,
+    "sensitivity": 252,
+    "CLEF": 1176
+  },
+  "unique_Campbell_rows_checked": 504,
+  "four_list_rows": 72,
+  "strata": 168,
+  "deletion_rows": 24,
+  "CLEF_anchor_checks": 2,
+  "status": "PASS",
+  "scope": "Post-result descriptive reaggregation; no reranking, policy changes, independent sampling claim, or manuscript promotion."
+}

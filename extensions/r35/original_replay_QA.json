@@ -1,0 +1,10 @@
+{
+  "R31_full_portfolio_cost_pairs": 168,
+  "certificate_errors": 0,
+  "greedy_coroutine_full_trace": 588,
+  "independent_policy_stop_checks": 2352,
+  "portfolios": 1176,
+  "race_stop_and_bound_checks": 2352,
+  "source_manifest_files": 31,
+  "winner_coroutine_full_trace": 1176
+}

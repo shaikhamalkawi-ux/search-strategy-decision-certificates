@@ -1,0 +1,13 @@
+{
+  "source_archive_sha256": "84ed5d856e98f09fc44150f02a1f1c97dd5616975c9f6754045f83f373b40a81",
+  "figure_pdf_sha256": {
+    "decision_architecture": "11f1484e35074ca8d333aa647731bde9862af7dd18a82d0bcb8d7700f562044d",
+    "costs": "e5eb0ca030a11c2df962b7f59c92bebe90975323c1bb600f5d5572a5399857e7",
+    "external_review_savings": "3124de0d9a0ea9143a84c97b5a582cd938ff5abd9157aab5dde2f51b4ff64bb5",
+    "half_cap": "bd59b6017cfb181a306c7aafd540ee3a7d7cad88ca833c9c348c0e92759bef86",
+    "category_preservation": "d1a09c79b5011947904d5f480c5a1d77e4d21beadb2bb60fad744666f183b041"
+  },
+  "figure_data_sha256": "1fb3ff20c671a6502e394c90ab9fa834afea8e6426788df6ef0a3b57b70e99c7",
+  "generator_sha256": "566befe271b10fe372da0023bb8de0b47d321d64abb1fc2aff98f6caad1f2d30",
+  "scope": "Private P9 drawing identities; regenerated PDF bytes can depend on rendering environment."
+}

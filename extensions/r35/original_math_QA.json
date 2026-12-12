@@ -1,0 +1,52 @@
+{
+  "pair_integer_state_checks": 5460,
+  "pair_threshold_checks": 38220,
+  "synthetic_policy_cases": 48,
+  "synthetic_examples": [
+    {
+      "hidden_labels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "G": 3,
+      "W": 1,
+      "H": 2,
+      "G_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "W_order": [
+        "b4"
+      ],
+      "H_order": [
+        "b1",
+        "b4"
+      ]
+    },
+    {
+      "hidden_labels": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "G": 1,
+      "W": 2,
+      "H": 1,
+      "G_order": [
+        "b1"
+      ],
+      "W_order": [
+        "b4",
+        "b1"
+      ],
+      "H_order": [
+        "b1"
+      ]
+    }
+  ],
+  "status": "PASS"
+}

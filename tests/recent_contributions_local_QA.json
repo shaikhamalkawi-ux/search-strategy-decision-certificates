@@ -1,0 +1,41 @@
+{
+  "scope": "Local source and synthetic checks; not a fresh network or empirical replay",
+  "python_source_syntax": "PASS",
+  "r32_finite_referee_checks": {
+    "seed": 20261211,
+    "cases": 230,
+    "checks": {
+      "sharp_differences": 8097,
+      "safe_and_regret": 2441,
+      "selected_list": 797,
+      "witness_equivalence": 2441,
+      "dual_lower_bound_sound": 6618,
+      "brute_minima": 498,
+      "coupled_completion_limitation_examples": 1
+    },
+    "total_checks": 20893,
+    "outcome": "PASS",
+    "limits": "Small finite enumerations only; no raw empirical rerun or general optimality proof.",
+    "restricted_completion_example": {
+      "product_upper": 0,
+      "restricted_upper": -1
+    }
+  },
+  "r35_original_synthetic_receipt_byte_identical": true,
+  "r35_frozen_policy_sha256": {
+    "r30/code/frozen_case_loader.py": "67faf4018716f6e4bfe6f735eab40ef1e944047ecca543094db56af336b32437",
+    "r30/code/run_r18.py": "8ba7c9a34ce40c132ba154390beb8350034a1e3ab248a742491b52e3eab76e71"
+  },
+  "ep21_parser_synthetic_cases": 15,
+  "p9_figure_generation_count": 5,
+  "p9_figure_byte_parity": {
+    "decision_architecture": true,
+    "costs": true,
+    "external_review_savings": true,
+    "half_cap": true,
+    "category_preservation": true
+  },
+  "r35_public_raw_replay": "NOT RUN",
+  "r36_full_private_reaggregation": "historical receipt only; not rerun",
+  "r37h_full_source_replay": "historical receipt only; not rerun"
+}
