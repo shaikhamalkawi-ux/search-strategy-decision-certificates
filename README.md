@@ -1,6 +1,6 @@
 # Search Strategy Decision Certificates
 
-Research companion to **Certifying search-strategy revisions under incomplete screening**.
+Research companion to **Exact minimax regret certificates for systematic review search-list revisions under incomplete screening**.
 
 **Research software and reproducibility candidate (R32 scientific baseline).** This repository provides the browser demonstration, the preserved compact primary kit, and additional source-only reproduction workflows with explicit verification receipts. It is not a claim of journal acceptance, a permanent DOI deposit, or complete reproduction of every presentation artifact.
 
@@ -64,3 +64,7 @@ For the five-figure EP7 editorial layout, see [the updated figure-to-evidence ma
 ### Practical researcher workflow (application update)
 
 The separate [researcher guide and two browser tools](docs/practical/index.html) support (1) a two-list strict-count comparison, including unequal-sized lists, and (2) the existing multi-list safeguarded regret comparison with equal-length lists. The intended GitHub Pages route is `/practical/` beneath the existing site; live HTTPS deployment must be verified separately. The two CSV examples contain invented records only. The update preserves the scientific decision engines and original reproduction files; the pair packet serializer now matches the original ASCII-escaped canonical JSON convention for Unicode inputs. Synthetic software checks passed 4,107 packet comparisons against the original Python issuer/verifier and 14 local browser interaction checks (one digest export used a test-only bridge). These are not prospective usability or human-time-savings results. Existing rights, licensing and archival DOI conditions remain unchanged. The application does not retrieve records, establish eligibility or authorize stopping a review.
+
+## Current author-review companion and recent extensions (12 December 2026)
+
+See the [current contribution and reproducibility index](docs/RECENT_CONTRIBUTIONS.md) for the P9 figure companion, finite mathematical verifier, separate R35 and R36 extensions, R37H-C4 source-lineage diagnostic, and experimental EP21 parser. These additions do not change the locked R32 manuscript results or the deployed EP20 application. The R35 public raw replay and the R36/R37H authorized-input replays have distinct verification limits. The current P9 manuscript and restricted source material remain private; no software licence or DOI is granted by this update.
