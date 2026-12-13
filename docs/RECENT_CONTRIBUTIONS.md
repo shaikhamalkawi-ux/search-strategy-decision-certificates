@@ -14,3 +14,7 @@ The main scientific baseline is R32. The latest author-review manuscript is R32â
 
 ## Publication boundary
 This code/documentation update contains only author-created code, aggregate derived values, synthetic examples and source/hash locators. It excludes private manuscripts, original/third-party raw datasets, record-level labels, ranks, traces, source projections, private audit exceptions and restricted exports. Existing public visibility is not an OSI license grant. Author-controlled license and third-party rights, immutable archival DOI and journal submission remain unresolved. No changes to the R32 scientific baseline or paper claims; R35/R36/R37 remain separately scoped.
+
+## EP23 â€” research-title presentation
+
+The current application uses the exact research article title, not a personal name, in the visible main heading and browser title. The EP22 scientific engine and workbook assets remain unchanged. [Versioned standalone source](practical/ep23.html) and [release package](../extensions/ep23/README.md). Live deployment of EP23 is not independently verified.

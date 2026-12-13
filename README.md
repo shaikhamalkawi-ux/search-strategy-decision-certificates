@@ -72,3 +72,7 @@ The separate [researcher guide and two browser tools](docs/practical/index.html)
 ## Current author-review companion and recent extensions (12 December 2026)
 
 See the [current contribution and reproducibility index](docs/RECENT_CONTRIBUTIONS.md) for the P9 figure companion, finite mathematical verifier, separate R35 and R36 extensions, R37H-C4 source-lineage diagnostic, and experimental EP21 parser. These additions do not change the locked R32 manuscript results ; EP22 updates only the application layer, with EP20 preserved. The R35 public raw replay and the R36/R37H authorized-input replays have distinct verification limits. The current P9 manuscript and restricted source material remain private; no software licence or DOI is granted by this update.
+
+## EP23 — research-title presentation
+
+The current application uses the exact research article title, not a personal name, in the visible main heading and browser title. The EP22 scientific engine and workbook assets remain unchanged. [Versioned standalone source](docs/practical/ep23.html) and [release package](extensions/ep23/README.md). Live deployment of EP23 is not independently verified.
